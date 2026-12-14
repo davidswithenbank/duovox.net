@@ -23,3 +23,21 @@
 		} catch (err) { /* counting must never break the link */ }
 	}, true);
 })();
+
+// Visitor source (14 Dec 2026). A visitor who arrives with ?cid=youtube (or x, linkedin, msads...) gets that word in the
+// Microsoft Store link in place of "duovoxnet", so Store installs can be split by source. The word names a post or advert,
+// never a person; it is read from the page's own address and kept nowhere (no cookie, no storage). Anything that is not
+// 1-20 letters and digits is ignored, and links with any other cid (duovoxbuy) are left alone. The change is made when the
+// link is pressed, in time for a click, a middle click, the right-click menu and the keyboard.
+(function () {
+	var cid = '';
+	try { cid = (new URLSearchParams(location.search).get('cid') || '').toLowerCase(); } catch (err) { return; }
+	if (!/^[a-z0-9]{1,20}$/.test(cid)) return;
+	function carry(e) {
+		try {
+			var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.microsoft.com/detail/"]') : null;
+			if (a) a.href = a.href.replace(/([?&]cid=)duovoxnet(?=&|#|$)/, '$1' + cid);
+		} catch (err) { /* must never break the link */ }
+	}
+	['pointerdown', 'focusin', 'click'].forEach(function (t) { document.addEventListener(t, carry, true); });
+})();
