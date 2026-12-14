@@ -528,6 +528,10 @@ a:focus-visible,
     margin-bottom: 0.5rem;
 }
 
+/* Page title, the line under it and the Store button are centred (David, 14 Dec 2026); the text below stays left. */
+.legal > h1, .legal > h1 + p, .legal > h1 + p + p:has(> .btn:only-child), .lc-wrap > h1, .lc-wrap > h1 + p { text-align: center; }
+.legal > h1 + p, .lc-wrap > h1 + p { max-width: 860px; margin-left: auto; margin-right: auto; text-wrap: balance; }
+
 .legal .last-updated {
     color: var(--text-muted);
     font-size: 0.9rem;
