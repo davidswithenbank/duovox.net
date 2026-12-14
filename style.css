@@ -514,12 +514,16 @@ a:focus-visible,
 /* ── Legal Pages ── */
 .legal {
     padding: 120px 1.5rem 80px;
-    max-width: 800px;
+    max-width: 1100px;   /* was 800: titles wrapped (David, 14 Dec 2026); same width as the menu and the Help page */
     margin: 0 auto;
 }
 
+.legal figure { max-width: 880px; margin-left: auto !important; margin-right: auto !important; }   /* as wide as the videos */
+.legal:has(.contact-form) { max-width: 800px; }   /* the form page stays narrow */
+
 .legal h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
+    text-wrap: balance;   /* a title that still needs two lines splits evenly */
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
