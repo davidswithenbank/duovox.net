@@ -553,7 +553,7 @@ a:focus-visible,
     line-height: 1.7;
 }
 
-.legal ul {
+.legal ul, .legal ol {
     padding-left: 1.5rem;
     margin-bottom: 1rem;
 }
@@ -1244,7 +1244,7 @@ a:focus-visible,
 [dir="rtl"] .lang-wrap { margin-left: 0; margin-right: 1.5rem; }
 [dir="rtl"] .price-features { text-align: right; }
 [dir="rtl"] .price-features li::before { float: right; margin-left: 0.4rem; }
-[dir="rtl"] .legal ul { padding-left: 0; padding-right: 1.5rem; }
+[dir="rtl"] .legal ul, [dir="rtl"] .legal ol { padding-left: 0; padding-right: 1.5rem; }
 [dir="rtl"] .disclaimer-box { border-left-width: 1px; border-right: 4px solid #FF9800; }
 [dir="rtl"] .footer-links { flex-direction: row-reverse; }
 [dir="rtl"] .feature-card { text-align: right; }
