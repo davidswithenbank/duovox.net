@@ -64,7 +64,7 @@
   // stays in the markup as-is.
   function applyCurr(code) {
     // Headline price amounts.
-    var amounts = document.querySelectorAll('.price-amount, .price-highlight-amount');
+    var amounts = document.querySelectorAll('.price-amount, .price-highlight-amount, .facts-price [data-product]');
     for (var i = 0; i < amounts.length; i++) {
       var el = amounts[i];
       var val = el.getAttribute('data-price-' + code);
