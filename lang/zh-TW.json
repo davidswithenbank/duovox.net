@@ -540,7 +540,7 @@
   "home.faq.10": "我需要建立帳號嗎？",
   "home.faq.11": "不用。DuoVox 無需帳號或註冊即可使用。下載應用程式後即可立即開始使用。方案和時數可在應用程式內透過 Microsoft Store 購買，或在本網站使用信用卡或 PayPal 購買。",
   "home.faq.12": "我的方案支援哪些語言？",
-  "home.faq.13": "DuoVox 總共支援 68 種語言，但您可使用的數量取決於您的方案。在 Free 方案中，26 種語言可完全在您的裝置上運作 &mdash; 字幕與翻譯皆可 &mdash; 另外還有 5 種可在您的裝置上提供字幕，但翻譯則需要線上方案。Standard 和 Professional 都支援 64 種語言，提供即時 AI 轉錄與翻譯。完整清單以及每種語言在各方案中的具體功能，請見<a href=\"languages.html\">支援語言頁面</a>。",
+  "home.faq.13": "DuoVox 總共支援 68 種語言，但你實際可使用的語言數量取決於你的方案。在 Free 方案中，有 26 種語言可完全在你的裝置上運作&mdash;字幕與翻譯皆可&mdash;另有 5 種語言可在你的裝置上提供字幕：Kazakh 和 Uzbek 可在連線方案上翻譯，而 Esperanto、Kyrgyz 和 Tajik 目前尚無法翻譯。Standard 和 Professional 方案都涵蓋 64 種語言，提供即時 AI 轉錄與翻譯。完整清單，以及每種語言在各方案中的具體功能，請見<a href=\"languages.html\">支援語言頁面</a>。",
   "home.faq.14": "什麼是 Private Mode？",
   "home.faq.15": "Private Mode 是最嚴格的隱私設定，包含於 Standard 與 Professional；仍有時數時，隨用隨付也可使用。它會阻止 DuoVox 寫入任何本機記錄，因此工作階段結束後，裝置上不會留下任何相關資訊。它是為敏感對話而設計——例如法律、醫療或商業情境——在這些情況下，連本機紀錄都不希望保留。在任何方案中，我們都不會儲存音訊；Private Mode 更進一步，也會移除裝置上的痕跡。",
   "home.faq.16": "我可以轉錄或翻譯我已經有的檔案嗎？",
