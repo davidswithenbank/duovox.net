@@ -96,4 +96,24 @@
     <loc>https://duovox.net/buy.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://duovox.net/in-person-translation.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://duovox.net/windows-live-captions-alternative.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://duovox.net/webex-translation.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://duovox.net/slack-huddle-translation.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://duovox.net/language-learning.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>

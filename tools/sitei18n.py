@@ -25,6 +25,8 @@ PAGES = ["index.html", "calls.html", "languages.html", "security.html", "contact
          "medical-interpreting.html", "legal-interpreting.html",
          "buy.html",   # 21 Nov 2026: card/PayPal sales page   # 2 Nov 2026   # 16 Oct 2026
          "game-chat-translation.html", "video-subtitles.html", "webinar-translation.html",   # 14 Dec 2026: use pages
+         "in-person-translation.html", "windows-live-captions-alternative.html", "webex-translation.html",   # 15 Dec 2026
+         "slack-huddle-translation.html", "language-learning.html",
          "checkout-done.html"]   # 27 Nov 2026: the thank-you page after a card/PayPal payment (noindex)
 # Pages built per language but kept OUT of the sitemap (not for search). They still get hreflang alternates:
 # i18n.js uses those to find a page's language copy.
