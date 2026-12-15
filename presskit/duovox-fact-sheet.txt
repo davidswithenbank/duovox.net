@@ -13,10 +13,10 @@ Key facts
 - Platform: Windows 10 (version 1903 or later) and Windows 11, 64-bit. Android is in development; no date announced.
 - Get it: https://apps.microsoft.com/detail/9MSN7866TJQH
   Not yet available in the EU and EEA, Turkey, Saudi Arabia or Nigeria.
-- Languages: translation across 62 languages; speech recognised in 57 languages on Professional, 53 on Standard and 31 offline on Free; app interface in 23 languages.
+- Languages: 62 languages in total; speech recognised in 57 languages on Professional, 53 on Standard and 31 offline on Free; app interface in 23 languages.
 - Plans: Free, Standard, Professional, and Pay-As-You-Go hours that never expire.
   Current prices: https://duovox.net/press.html (prices change; please check there rather than this file).
-- Privacy: Free runs fully on the device. On every plan, audio, transcripts and translations are never stored on DuoVox's own servers.
+- Privacy: Free runs fully on the device. On every plan, audio, transcripts and translations are not stored on DuoVox's own servers unless you send them to us in a support report.
 - Website: https://duovox.net
 - Video: https://www.youtube.com/watch?v=yXY5IpzYFUU
 - Video tutorials: https://www.youtube.com/playlist?list=PLBsH7wbVquRE

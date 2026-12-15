@@ -78,6 +78,10 @@ def problems(key, en_text, is_html, tr, plans=None):
     en_nums, tr_nums = numbers(en_text), numbers(tr)
     for n in set(en_nums):
         if tr_nums.count(n) < en_nums.count(n):
+            # 15 Dec 2026: Arabic writes "two months/hours/days" as one dual word with no digit
+            # (شهرين, ساعتين, يومين); "2 شهرًا" is wrong grammar. Only for 2, only these dual words.
+            if n == "2" and re.search("\u0634\u0647\u0631\u064a\u0646|\u0633\u0627\u0639\u062a\u064a\u0646|\u064a\u0648\u0645\u064a\u0646", tr):
+                continue
             out.append(("NUMBERS", "'%s' missing" % n))
     for ph in ("{p}", "{n}", "{d}"):
         if ph in en_text and tr.count(ph) != 1:

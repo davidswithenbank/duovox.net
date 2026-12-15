@@ -206,3 +206,10 @@
     .facts > div { grid-template-columns: 1fr; gap: 2px; }
     .use-links a { font-size: .88rem; padding: 8px 14px; }
 }
+/* 15 Dec 2026 (audit, David "fix all"): the H1 is the descriptive line (search engines read it); the brand line
+ * above it looks exactly as the old H1 did. */
+.home-c .hero-c .hero-brand { font-size: 2.3rem; font-weight: 800; line-height: 1.6; display: flex; align-items: center; gap: .6rem; margin: 0 0 .4rem;
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+@media (max-width: 1000px) { .home-c .hero-c .hero-brand { justify-content: center; } }
+.home-c .hero-c h1.subtitle { font-size: 1.12rem; font-weight: 400; line-height: 1.6; display: block; margin: 0 0 .6rem;
+    background: none; -webkit-text-fill-color: currentColor; color: var(--text-primary); }

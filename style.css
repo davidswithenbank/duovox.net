@@ -1275,3 +1275,7 @@ a:focus-visible,
 .comparison-table.cmp-short tr.cmp-more { display: none; }
 .cmp-showall { text-align: center; margin: 0.9rem 0 0; }
 .cmp-showall .btn { padding: 0.5rem 1.1rem; font-size: 0.9rem; }
+
+/* 15 Dec 2026: "Also translate" links at the foot of each use page */
+.use-more { list-style: none; padding: 0; margin: .8rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.use-more a { display: inline-block; padding: .4rem .8rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; }

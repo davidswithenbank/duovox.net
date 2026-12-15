@@ -18,8 +18,8 @@
     <meta name="twitter:description" content="Both sides of a conversation as live text and translation, on your Windows PC.">
     <meta name="twitter:image" content="https://duovox.net/og-image.png">
     <link rel="icon" type="image/png" href="icon.png">
-    <link rel="stylesheet" href="style.css?v=3">
-    <link rel="stylesheet" href="home-condensed.css?v=9">
+    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="home-condensed.css?v=10">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -177,8 +177,8 @@
 <!-- Hero -->
 <section class="hero hero-c" id="main-content">
     <div class="hero-c-text">
-        <h1><img src="icon.png" alt="" class="hero-c-icon">DuoVox</h1>
-        <p class="subtitle" data-i18n="home.subtitle2">Live captions and translation for both sides of a conversation, on your Windows PC.</p>
+        <p class="hero-brand"><img src="icon.png" alt="" class="hero-c-icon">DuoVox</p>
+        <h1 class="subtitle" data-i18n="home.subtitle2">Live captions and translation for both sides of a conversation, on your Windows PC.</h1>
         <p class="tagline" data-i18n="home.tagline2">Built for professional interpreters, and for anyone on a call across a language gap. DuoVox writes down what each person says and translates it, live and side by side, from a Teams or Zoom call, anything else your PC plays, or the people in the room. The free plan runs offline.</p>
         <div class="hero-c-cta">
             <a href="https://apps.microsoft.com/detail/9MSN7866TJQH?cid=duovoxnet" class="btn btn-primary">
@@ -226,9 +226,15 @@
     <div class="use-links">
         <a href="discord-translation.html"><span aria-hidden="true">&#127911;</span> <span data-i18n="home.use.discord">Discord voice chat</span></a>
         <a href="game-chat-translation.html"><span aria-hidden="true">&#127918;</span> <span data-i18n="home.use.game">Game voice chat</span></a>
-        <a href="calls.html"><span aria-hidden="true">&#128222;</span> <span data-i18n="home.use.calls">Teams and Zoom calls</span></a>
+        <a href="zoom-translation.html"><span aria-hidden="true">&#127909;</span> <span data-i18n="home.use.zoom">Zoom meetings</span></a>
+        <a href="teams-translation.html"><span aria-hidden="true">&#128101;</span> <span data-i18n="home.use.teams">Microsoft Teams calls</span></a>
+        <a href="meet-translation.html"><span aria-hidden="true">&#128249;</span> <span data-i18n="home.use.meet">Google Meet calls</span></a>
+        <a href="whatsapp-translation.html"><span aria-hidden="true">&#128172;</span> <span data-i18n="home.use.whatsapp">WhatsApp calls</span></a>
+        <a href="calls.html"><span aria-hidden="true">&#128222;</span> <span data-i18n="home.use.allcalls">Other video calls</span></a>
         <a href="video-subtitles.html"><span aria-hidden="true">&#127916;</span> <span data-i18n="home.use.video">Any video</span></a>
         <a href="webinar-translation.html"><span aria-hidden="true">&#127891;</span> <span data-i18n="home.use.webinar">Webinars and lessons</span></a>
+        <a href="youtube-translation.html"><span aria-hidden="true">&#9654;&#65039;</span> <span data-i18n="home.use.youtube">YouTube videos</span></a>
+        <a href="live-captions-translation.html"><span aria-hidden="true">&#128488;&#65039;</span> <span data-i18n="home.use.lc">Windows Live Captions</span></a>
     </div>
 </section>
 
@@ -277,7 +283,7 @@
 <!-- Pricing -->
 <section class="section" id="pricing">
     <h2 class="section-title" data-i18n="home.pricing.title">Simple Pricing</h2>
-    <p class="section-subtitle" data-i18n-html="home.pricing.subtitle">Choose the plan that fits how you use DuoVox. Longer-term plans cost less than paying month by month, or pay only for what you use with Pay-As-You-Go.<br><small style="opacity:0.6;">Default prices in USD. UK visitors see GBP. DuoVox is not yet available in the EU or EEA. At checkout the Microsoft Store, or Paddle if you pay by card or PayPal on duovox.net, charges the equivalent in your local currency. Subscriptions renew automatically until you cancel, and you can cancel at any time.</small></p>
+    <p class="section-subtitle" data-i18n-html="home.pricing.subtitle">Choose the plan that fits how you use DuoVox. Longer-term plans cost less than paying month by month, or pay only for what you use with Pay-As-You-Go.<br><small style="opacity:0.6;">Default prices in USD. UK visitors see GBP. DuoVox is not yet available in the EU or EEA, Turkey, Saudi Arabia or Nigeria. At checkout the Microsoft Store, or Paddle if you pay by card or PayPal on duovox.net, charges the equivalent in your local currency. Subscriptions renew automatically until you cancel, and you can cancel at any time.</small></p>
     <div id="site-offer" class="site-offer" hidden></div>
 <!-- offer-i18n: generated (special-offer card wording; offers.js reads it on the language pages) -->
 <template id="offer-i18n">
@@ -423,7 +429,7 @@
 <span data-i18n="offer.t.try-pro.badge">Upgrade offer</span>
 <span data-i18n="offer.t.try-pro.cta">Try Professional</span>
 <span data-i18n="offer.t.try-pro.eyebrow">Try Professional</span>
-<span data-i18n="offer.t.try-pro.headline">Try our *most accurate* engine</span>
+<span data-i18n="offer.t.try-pro.headline">Try our *Professional* engine</span>
 <span data-i18n="offer.t.try-pro.subhead">{hours} Professional hours for less: built for specialist and professional work.</span>
 <span data-i18n="offer.t.valentines.badge">Valentine's</span>
 <span data-i18n="offer.t.valentines.cta">Get the offer</span>
@@ -554,7 +560,7 @@
                 <a href="https://apps.microsoft.com/detail/9MSN7866TJQH?cid=duovoxnet" class="btn btn-secondary btn-store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="plan.btn.app">Get the free app</span></a>
                 <a data-quickbuy="std-plans" href="buy.html#plans" class="btn btn-secondary btn-store btn-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span class="btn-two"><span data-i18n="plan.btn.plan">Buy this plan</span><small data-i18n="plan.btn.via">card or PayPal</small></span></a>
                 <div class="price-notes">
-                    <p class="cta-micro" data-i18n="home.pricing.standard.micro">Best if you use it 10+ hours per month.</p>
+                    <p class="cta-micro" data-i18n="home.pricing.standard.micro">Best if you use it 12+ hours per month.</p>
                 </div>
             </div>
         </div>
@@ -583,7 +589,7 @@
                 <a href="https://apps.microsoft.com/detail/9MSN7866TJQH?cid=duovoxnet" class="btn btn-primary btn-store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="plan.btn.app">Get the free app</span></a>
                 <a data-quickbuy="pro-plans" href="buy.html#plans" class="btn btn-secondary btn-store btn-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span class="btn-two"><span data-i18n="plan.btn.plan">Buy this plan</span><small data-i18n="plan.btn.via">card or PayPal</small></span></a>
                 <div class="price-notes">
-                    <p class="cta-micro" data-i18n="home.pricing.professional.micro">Best if you use it 28+ hours per month.</p>
+                    <p class="cta-micro" data-i18n="home.pricing.professional.micro">Best if you use it 31+ hours per month.</p>
                 </div>
             </div>
         </div>
@@ -806,7 +812,7 @@
                 </tr>
                 <tr>
                     <td><span class="cmp-feat" data-i18n="home.cmpx.subs">Subtitles from live sessions and media files</span><span class="cmp-sub" data-i18n="home.cmpx.subs.sub">Ready-to-use SRT and VTT files, transcribed and, if you want, translated</span></td>
-                    <td data-label="DuoVox" class="highlight-col" data-i18n-html="home.cmpx.subs.dv"><span class="check">&#10003;</span> Professional <span class="unique-badge">Standout</span></td>
+                    <td data-label="DuoVox" class="highlight-col" data-i18n-html="home.cmpx.subs.dv"><span class="check">&#10003;</span> Standard &amp; Professional <span class="unique-badge">Standout</span></td>
                     <td data-label="Google" class="cmp-none">&mdash;</td>
                     <td data-label="iTranslate" class="cmp-none">&mdash;</td>
                     <td data-label="Microsoft" class="cmp-none">&mdash;</td>
@@ -830,7 +836,7 @@
                 </tr>
                 <tr class="cmp-more">
                     <td><span class="cmp-feat" data-i18n="home.cmpx.private">Private Mode</span><span class="cmp-sub" data-i18n="home.cmpx.private.sub">Captions are cleared when you stop, with no local log, copy or export</span></td>
-                    <td data-label="DuoVox" class="highlight-col" data-i18n-html="home.cmp.44"><span class="check">&#10003;</span> Professional <span class="unique-badge">Standout</span></td>
+                    <td data-label="DuoVox" class="highlight-col" data-i18n-html="home.cmp.44"><span class="check">&#10003;</span> Standard &amp; Professional <span class="unique-badge">Standout</span></td>
                     <td data-label="Google" class="cmp-none">&mdash;</td>
                     <td data-label="iTranslate" class="cmp-none">&mdash;</td>
                     <td data-label="Microsoft" class="cmp-none">&mdash;</td>
@@ -923,7 +929,7 @@
         <div class="faq-item">
             <button class="faq-question" aria-expanded="false" onclick="this.parentElement.classList.toggle('open');this.setAttribute('aria-expanded',this.parentElement.classList.contains('open'))" data-i18n="home.faq.12">Which languages work on my plan?</button>
             <div class="faq-answer">
-                <p data-i18n-html="home.faq.13">DuoVox supports 62 languages in total, but how many you can use depends on your plan. On Free, 26 languages work completely on your device &mdash; captions and translation both &mdash; and a further 5 give you captions on your device with translation needing an online plan. Standard covers 53 languages with live AI transcription and translation, and Professional covers 57. The full list, and exactly what each language does on each plan, is on the <a href="languages.html">supported languages page</a>.</p>
+                <p data-i18n-html="home.faq.13">DuoVox supports 62 languages in total, but how many you can use depends on your plan. On Free, 26 languages work completely on your device &mdash; captions and translation both &mdash; and a further 5 give you captions on your device: Kazakh and Uzbek can be translated on an online plan, and Esperanto, Kyrgyz and Tajik cannot be translated yet. Standard covers 53 languages with live AI transcription and translation, and Professional covers 57. The full list, and exactly what each language does on each plan, is on the <a href="languages.html">supported languages page</a>.</p>
             </div>
         </div>
         <div class="faq-item">
