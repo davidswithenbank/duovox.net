@@ -437,7 +437,7 @@
   "meta.contact.desc": "DuoVox टीम से संपर्क करें। सामान्य पूछताछ, सुझाव और व्यवसाय सहायता।",
   "price.from": "{p} से शुरू",
   "price.per_month": "प्रति माह",
-  "price.annual_year": "या {p}/वर्ष — 1 महीना मुफ़्त",
+  "price.annual_year": "या {p}/वर्ष — 2 महीने से ज़्यादा मुफ़्त",
   "price.annual_6mo": "या {p}/6 महीने",
   "price.payg_standard": "स्टैंडर्ड गुणवत्ता: {p}/hour",
   "price.payg_professional": "प्रोफ़ेशनल गुणवत्ता: {p}/hour",

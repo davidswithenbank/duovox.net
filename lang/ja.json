@@ -437,7 +437,7 @@
   "meta.contact.desc": "DuoVox チームへのお問い合わせ。一般的なご質問、ご提案、法人向けサポート。",
   "price.from": "{p}〜",
   "price.per_month": "/月",
-  "price.annual_year": "または {p}/年（1 か月分無料）",
+  "price.annual_year": "または {p}/年（2 か月分以上無料）",
   "price.annual_6mo": "または {p}/6 か月",
   "price.payg_standard": "スタンダード品質: {p}/時間",
   "price.payg_professional": "プロフェッショナル品質: {p}/時間",

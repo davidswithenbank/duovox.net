@@ -36,7 +36,7 @@ SITE = "https://duovox.net"
 PRICE_TEMPLATES = {
     "price.from": "from {p}",
     "price.per_month": "per month",
-    "price.annual_year": "or {p}/yr — 1 month free",
+    "price.annual_year": "or {p}/yr — over 2 months free",
     "price.annual_6mo": "or {p}/6mo",
     "price.payg_standard": "Standard quality: {p}/hour",
     "price.payg_professional": "Professional quality: {p}/hour",
