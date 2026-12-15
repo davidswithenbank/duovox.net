@@ -1279,3 +1279,14 @@ a:focus-visible,
 /* 15 Dec 2026: "Also translate" links at the foot of each use page */
 .use-more { list-style: none; padding: 0; margin: .8rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .use-more a { display: inline-block; padding: .4rem .8rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; }
+/* Use pages: facts box + questions (15 Dec 2026, growth 3C) */
+.use-facts-dl { max-width: none; margin: 0.5rem 0 2rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.use-facts-dl > div { display: grid; grid-template-columns: 190px 1fr; gap: 1rem; padding: 12px 20px; }
+.use-facts-dl > div + div { border-top: 1px solid var(--border); }
+.use-facts-dl dt { font-weight: 600; color: var(--text-primary); }
+.use-facts-dl dd { margin: 0; color: var(--text-secondary); line-height: 1.5; }
+.use-facts-dl dd a { color: var(--accent-light); }
+.use-facts-dl .facts-price { list-style: none; margin: 0; padding: 0; }
+.use-qa h3 { font-size: 1.05rem; margin: 1.25rem 0 0.35rem; color: var(--text-primary); }
+.use-qa p { margin: 0 0 0.5rem; }
+@media (max-width: 600px) { .use-facts-dl > div { grid-template-columns: 1fr; gap: 2px; } }
