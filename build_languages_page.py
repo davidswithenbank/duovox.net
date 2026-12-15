@@ -87,6 +87,33 @@ if not _m:
     sys.exit("could not find LanguagesEnglish — refusing to guess the language list")
 PICKER = re.findall(r'"([^"]+)"', _m.group(1))
 
+# ── v14 (Dec 2026): Standard AND Professional caption with Soniox; the picker gains six Soniox-only names. ──
+# Read from the app exactly as the app does it: TesterLanguageOrder.AddNew (ordinal sort after the first entry) and
+# SonioxAssembler.CodeFor (Supported set + the same code mapping). Traditional Chinese has no Soniox code but is
+# captioned by the backup engine, so it counts where Deepgram / Azure has it (App, 13 Dec: "Traditional Chinese counts").
+_to = re.sub(r"//[^\n]*", "", read(r"CaptionOverlay\Services\TesterLanguageOrder.cs"))
+_so = re.search(r"SonioxOnly\s*=\s*\{(.*?)\};", _to, re.S)
+if not _so:
+    sys.exit("could not find TesterLanguageOrder.SonioxOnly")
+SONIOX_ONLY = re.findall(r'"([^"]+)"', _so.group(1))
+PICKER = [PICKER[0]] + sorted(PICKER[1:] + [n for n in SONIOX_ONLY if n not in PICKER])
+_sa = re.sub(r"//[^\n]*", "", read(r"CaptionOverlay\Services\SonioxAssembler.cs"))
+_ss = re.search(r"HashSet<string> Supported\s*=\s*new\(StringComparer\.Ordinal\)\s*\{(.*?)\};", _sa, re.S)
+if not _ss:
+    sys.exit("could not find SonioxAssembler.Supported")
+SONIOX = set(re.findall(r'"([a-z]{2,3})"', _ss.group(1)))
+if len(SONIOX) < 40 or len(SONIOX_ONLY) < 3:
+    sys.exit("Soniox lists parsed to nearly nothing")
+
+
+def soniox(c):
+    c = c.lower()
+    if c in ("", "und", "zh-tw", "zh-hant", "yue"):
+        return False
+    c = c.split("-")[0]
+    c = {"nb": "no", "nn": "no", "fil": "tl", "iw": "he", "kz": "kk"}.get(c, c)
+    return c in SONIOX
+
 # Same reason as above: read CODE, not comments.
 _i = _mv_code.find('"Romanian" => "ro"')
 if _i < 0:
@@ -154,24 +181,19 @@ def free_state(c, online):
 rows_free, rows_std, rows_pro = [], [], []
 n_free = n_part = 0
 for code, eng, native in LANGS:
-    _online = (code in DG) or (code in AZ)
+    _online = soniox(code) or (code == "zh-tw" and ((code in DG) or (code in AZ)))
     st, note = free_state(code, _online)
     if st == "yes":
         n_free += 1
     if st == "part":
         n_part += 1
     rows_free.append((code, eng, native, st, note))
-    if code in DG:
-        _snote = "Included"
-    elif code in AZ:
-        _snote = "Not available on Standard \u2014 available on Professional"
-    else:
-        _snote = "Not captioned on any plan"
-    rows_std.append((code, eng, native, "yes" if code in DG else "no", _snote))
-    rows_pro.append((code, eng, native, "yes" if code in AZ else "no",
-                     "Included" if code in AZ else ("Can be translated INTO, but speech in this language is not captioned"
-                      if base(code) in MT else "Not captioned on any plan")))
+    _pnote = "Included" if _online else ("Can be translated INTO, but speech in this language is not captioned"
+                                         if base(code) in MT else "Not captioned on any plan")
+    rows_std.append((code, eng, native, "yes" if _online else "no", _pnote))
+    rows_pro.append((code, eng, native, "yes" if _online else "no", _pnote))
 
+ONLINE = {r[0] for r in rows_pro if r[3] == "yes"}
 n_std = sum(1 for r in rows_std if r[3] == "yes")
 n_pro = sum(1 for r in rows_pro if r[3] == "yes")
 
@@ -365,10 +387,10 @@ STAMP = datetime.date.today().strftime("%-d %B %Y" if os.name != "nt" else "%#d 
 # model ships for either. This sentence is built from the same maps the columns are.
 _translate_only = [eng for (code, eng, native, st, note) in rows_free
                    if st == "no"
-                   and code not in DG and code not in AZ
+                   and code not in ONLINE
                    and base(code) in MT]
 _never = [eng for (code, eng, native, st, note) in rows_free
-          if st == "no" and code not in DG and code not in AZ and base(code) not in MT]
+          if st == "no" and code not in ONLINE and base(code) not in MT]
 
 if _translate_only:
     _names = (" and ".join(_translate_only) if len(_translate_only) < 3

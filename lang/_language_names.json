@@ -60,7 +60,13 @@
     "Ukrainian": "الأوكرانية",
     "Urdu": "الأردية",
     "Uzbek": "الأوزبكية",
-    "Vietnamese": "الفيتنامية"
+    "Vietnamese": "الفيتنامية",
+    "Icelandic": "الآيسلندية",
+    "Macedonian": "المقدونية",
+    "Punjabi": "البنجابية",
+    "Sundanese": "السوندية",
+    "Swahili": "السواحلية",
+    "Welsh": "الويلزية"
   },
   "de": {
     "Afrikaans": "Afrikaans",
@@ -123,7 +129,13 @@
     "Ukrainian": "Ukrainisch",
     "Urdu": "Urdu",
     "Uzbek": "Usbekisch",
-    "Vietnamese": "Vietnamesisch"
+    "Vietnamese": "Vietnamesisch",
+    "Icelandic": "Isländisch",
+    "Macedonian": "Mazedonisch",
+    "Punjabi": "Panjabi",
+    "Sundanese": "Sundanesisch",
+    "Swahili": "Suaheli",
+    "Welsh": "Walisisch"
   },
   "es": {
     "Afrikaans": "Afrikáans",
@@ -186,7 +198,13 @@
     "Ukrainian": "Ucraniano",
     "Urdu": "Urdu",
     "Uzbek": "Uzbeko",
-    "Vietnamese": "Vietnamita"
+    "Vietnamese": "Vietnamita",
+    "Icelandic": "Islandés",
+    "Macedonian": "Macedonio",
+    "Punjabi": "Panyabí",
+    "Sundanese": "Sundanés",
+    "Swahili": "Suajili",
+    "Welsh": "Galés"
   },
   "fr": {
     "Afrikaans": "Afrikaans",
@@ -249,7 +267,13 @@
     "Ukrainian": "Ukrainien",
     "Urdu": "Ourdou",
     "Uzbek": "Ouzbek",
-    "Vietnamese": "Vietnamien"
+    "Vietnamese": "Vietnamien",
+    "Icelandic": "Islandais",
+    "Macedonian": "Macédonien",
+    "Punjabi": "Pendjabi",
+    "Sundanese": "Soundanais",
+    "Swahili": "Swahili",
+    "Welsh": "Gallois"
   },
   "hi": {
     "Afrikaans": "अफ़्रीकांस",
@@ -312,7 +336,13 @@
     "Ukrainian": "यूक्रेनी",
     "Urdu": "उर्दू",
     "Uzbek": "उज़्बेक",
-    "Vietnamese": "वियतनामी"
+    "Vietnamese": "वियतनामी",
+    "Icelandic": "आइसलैंडिक",
+    "Macedonian": "मैसेडोनियाई",
+    "Punjabi": "पंजाबी",
+    "Sundanese": "सुंडानी",
+    "Swahili": "स्वाहिली",
+    "Welsh": "वेल्श"
   },
   "id": {
     "Afrikaans": "Afrikaans",
@@ -375,7 +405,13 @@
     "Ukrainian": "Bahasa Ukraina",
     "Urdu": "Bahasa Urdu",
     "Uzbek": "Bahasa Uzbek",
-    "Vietnamese": "Bahasa Vietnam"
+    "Vietnamese": "Bahasa Vietnam",
+    "Icelandic": "Islandia",
+    "Macedonian": "Makedonia",
+    "Punjabi": "Punjabi",
+    "Sundanese": "Sunda",
+    "Swahili": "Swahili",
+    "Welsh": "Wales"
   },
   "it": {
     "Afrikaans": "Afrikaans",
@@ -438,7 +474,13 @@
     "Ukrainian": "Ucraino",
     "Urdu": "Urdu",
     "Uzbek": "Uzbeco",
-    "Vietnamese": "Vietnamita"
+    "Vietnamese": "Vietnamita",
+    "Icelandic": "Islandese",
+    "Macedonian": "Macedone",
+    "Punjabi": "Punjabi",
+    "Sundanese": "Sundanese",
+    "Swahili": "Swahili",
+    "Welsh": "Gallese"
   },
   "ja": {
     "Afrikaans": "アフリカーンス語",
@@ -501,7 +543,13 @@
     "Ukrainian": "ウクライナ語",
     "Urdu": "ウルドゥー語",
     "Uzbek": "ウズベク語",
-    "Vietnamese": "ベトナム語"
+    "Vietnamese": "ベトナム語",
+    "Icelandic": "アイスランド語",
+    "Macedonian": "マケドニア語",
+    "Punjabi": "パンジャブ語",
+    "Sundanese": "スンダ語",
+    "Swahili": "スワヒリ語",
+    "Welsh": "ウェールズ語"
   },
   "ko": {
     "Afrikaans": "아프리칸스어",
@@ -564,7 +612,13 @@
     "Ukrainian": "우크라이나어",
     "Urdu": "우르두어",
     "Uzbek": "우즈베크어",
-    "Vietnamese": "베트남어"
+    "Vietnamese": "베트남어",
+    "Icelandic": "아이슬란드어",
+    "Macedonian": "마케도니아어",
+    "Punjabi": "펀자브어",
+    "Sundanese": "순다어",
+    "Swahili": "스와힐리어",
+    "Welsh": "웨일스어"
   },
   "nl": {
     "Afrikaans": "Afrikaans",
@@ -627,7 +681,13 @@
     "Ukrainian": "Oekraïens",
     "Urdu": "Urdu",
     "Uzbek": "Oezbeeks",
-    "Vietnamese": "Vietnamees"
+    "Vietnamese": "Vietnamees",
+    "Icelandic": "IJslands",
+    "Macedonian": "Macedonisch",
+    "Punjabi": "Punjabi",
+    "Sundanese": "Soendanees",
+    "Swahili": "Swahili",
+    "Welsh": "Welsh"
   },
   "pl": {
     "Afrikaans": "Afrikaans",
@@ -690,7 +750,13 @@
     "Ukrainian": "Ukraiński",
     "Urdu": "Urdu",
     "Uzbek": "Uzbecki",
-    "Vietnamese": "Wietnamski"
+    "Vietnamese": "Wietnamski",
+    "Icelandic": "Islandzki",
+    "Macedonian": "Macedoński",
+    "Punjabi": "Pendżabski",
+    "Sundanese": "Sundajski",
+    "Swahili": "Suahili",
+    "Welsh": "Walijski"
   },
   "pt": {
     "Afrikaans": "Africâner",
@@ -753,7 +819,13 @@
     "Ukrainian": "Ucraniano",
     "Urdu": "Urdu",
     "Uzbek": "Uzbeque",
-    "Vietnamese": "Vietnamita"
+    "Vietnamese": "Vietnamita",
+    "Icelandic": "Islandês",
+    "Macedonian": "Macedônio",
+    "Punjabi": "Punjabi",
+    "Sundanese": "Sundanês",
+    "Swahili": "Suaíli",
+    "Welsh": "Galês"
   },
   "ru": {
     "Afrikaans": "Африкаанс",
@@ -816,7 +888,13 @@
     "Ukrainian": "Украинский",
     "Urdu": "Урду",
     "Uzbek": "Узбекский",
-    "Vietnamese": "Вьетнамский"
+    "Vietnamese": "Вьетнамский",
+    "Icelandic": "Исландский",
+    "Macedonian": "Македонский",
+    "Punjabi": "Панджаби",
+    "Sundanese": "Сунданский",
+    "Swahili": "Суахили",
+    "Welsh": "Валлийский"
   },
   "th": {
     "Afrikaans": "อาฟริกานส์",
@@ -879,7 +957,13 @@
     "Ukrainian": "ภาษายูเครน",
     "Urdu": "ภาษาอูรดู",
     "Uzbek": "ภาษาอุซเบก",
-    "Vietnamese": "ภาษาเวียดนาม"
+    "Vietnamese": "ภาษาเวียดนาม",
+    "Icelandic": "ไอซ์แลนด์",
+    "Macedonian": "มาซิโดเนีย",
+    "Punjabi": "ปัญจาบ",
+    "Sundanese": "ซุนดา",
+    "Swahili": "สวาฮีลี",
+    "Welsh": "เวลส์"
   },
   "tr": {
     "Afrikaans": "Afrikaanca",
@@ -942,7 +1026,13 @@
     "Ukrainian": "Ukraynaca",
     "Urdu": "Urduca",
     "Uzbek": "Özbekçe",
-    "Vietnamese": "Vietnamca"
+    "Vietnamese": "Vietnamca",
+    "Icelandic": "İzlandaca",
+    "Macedonian": "Makedonca",
+    "Punjabi": "Pencapça",
+    "Sundanese": "Sundaca",
+    "Swahili": "Svahili dili",
+    "Welsh": "Galce"
   },
   "uk": {
     "Afrikaans": "Африкаанс",
@@ -1005,7 +1095,13 @@
     "Ukrainian": "Українська",
     "Urdu": "Урду",
     "Uzbek": "Узбецька",
-    "Vietnamese": "В'єтнамська"
+    "Vietnamese": "В'єтнамська",
+    "Icelandic": "Ісландська",
+    "Macedonian": "Македонська",
+    "Punjabi": "Панджабі",
+    "Sundanese": "Сунданська",
+    "Swahili": "Суахілі",
+    "Welsh": "Валлійська"
   },
   "vi": {
     "Afrikaans": "Tiếng Afrikaans",
@@ -1068,7 +1164,13 @@
     "Ukrainian": "Tiếng Ukraina",
     "Urdu": "Tiếng Urdu",
     "Uzbek": "Tiếng Uzbek",
-    "Vietnamese": "Tiếng Việt"
+    "Vietnamese": "Tiếng Việt",
+    "Icelandic": "Tiếng Iceland",
+    "Macedonian": "Tiếng Macedonia",
+    "Punjabi": "Tiếng Punjab",
+    "Sundanese": "Tiếng Sunda",
+    "Swahili": "Tiếng Swahili",
+    "Welsh": "Tiếng Wales"
   },
   "zh-CN": {
     "Afrikaans": "南非荷兰语",
@@ -1131,7 +1233,13 @@
     "Ukrainian": "乌克兰语",
     "Urdu": "乌尔都语",
     "Uzbek": "乌兹别克语",
-    "Vietnamese": "越南语"
+    "Vietnamese": "越南语",
+    "Icelandic": "冰岛语",
+    "Macedonian": "马其顿语",
+    "Punjabi": "旁遮普语",
+    "Sundanese": "巽他语",
+    "Swahili": "斯瓦希里语",
+    "Welsh": "威尔士语"
   },
   "zh-TW": {
     "Afrikaans": "南非荷蘭文",
@@ -1194,6 +1302,12 @@
     "Ukrainian": "烏克蘭語",
     "Urdu": "烏爾都語",
     "Uzbek": "烏茲別克語",
-    "Vietnamese": "越南語"
+    "Vietnamese": "越南語",
+    "Icelandic": "冰島語",
+    "Macedonian": "馬其頓語",
+    "Punjabi": "旁遮普語",
+    "Sundanese": "巽他語",
+    "Swahili": "史瓦希里語",
+    "Welsh": "威爾斯語"
   }
 }
