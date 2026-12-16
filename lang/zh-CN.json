@@ -595,7 +595,7 @@
   "suggest.no": "不用了，谢谢",
   "footer.press": "媒体资料包",
   "home.faq.22": "如何开始使用？",
-  "home.faq.23": "观看我们的简短<a href=\"https://youtu.be/0zPZ4HyJcn4\">入门视频</a>。视频会演示如何选择你的两种语言、选择 DuoVox 要听取的内容、开始生成字幕、更改布局，以及在菜单中找到其他所有功能。其他每项功能在我们的<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">视频教程</a>中也都有各自的简短视频。应用中的菜单还提供完整的《用户指南》和帮助。",
+  "home.faq.23": "观看我们的简短<a href=\"https://youtu.be/n8AfcJ3gj48\">入门视频</a>。视频会演示如何选择让 DuoVox 监听的内容、选择两种语言、开始显示字幕、放大文字或复制对话，以及切换到完整视图来使用所有设置。其他每项功能在我们的<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">视频教程</a>中也都有各自的简短视频。应用中的菜单还提供完整的用户指南和帮助。",
   "nav.help": "帮助",
   "help.title": "帮助与支持",
   "help.intro": "开始使用 DuoVox 所需的一切，以及最常见问题的解答。找不到您需要的内容？请发送邮件至 <a href=\"mailto:support@duovox.net\">support@duovox.net</a>。",
@@ -608,7 +608,7 @@
   "help.card.contact": "联系支持",
   "help.card.contact.sub": "报告问题或提出想法",
   "help.start.title": "快速开始",
-  "help.start.intro": "这段简短视频会介绍如何选择两种语言、选择 DuoVox 要收听的内容、开始显示字幕、更改布局，以及在菜单中找到其他所有功能。",
+  "help.start.intro": "这段简短视频会演示如何选择让 DuoVox 监听的内容、选择两种语言、开始显示字幕、放大文字或复制对话，以及切换到完整视图来使用所有设置。",
   "help.guide.title": "用户指南",
   "help.guide.intro": "DuoVox 用户指南通过截图讲解每一项功能。它也内置在应用中：打开菜单并选择“用户指南”。",
   "help.guide.lang": "指南语言：",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>电子邮件：</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>。请附上您的应用版本和设备 ID（菜单 &rarr; 关于 DuoVox）。",
   "help.contact.idea": "<strong>想法和功能请求：</strong>打开菜单并选择<strong>发送建议</strong>。每一条都会被阅读。",
   "meta.help.title": "帮助与支持 - DuoVox | David Arthur Software",
-  "meta.help.desc": "开始使用 DuoVox：两分钟视频、在线和 PDF 版完整用户指南、常见问题解答，以及如何联系支持团队。",
+  "meta.help.desc": "开始使用 DuoVox：简短视频、在线和 PDF 版完整用户指南、常见问题解答，以及如何联系支持团队。",
   "home.who.interp": "<a href=\"interpreters.html\">了解 DuoVox 如何帮助口译员 &rarr;</a>",
   "footer.interpreters": "面向口译员",
   "interp.title": "每场口译任务的贴身听写助手",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "学习者小贴士",
   "learn.faq.q1": "我可以使用哪些语言？",
   "meta.language-learning.title": "通过实时字幕和翻译学习语言 - DuoVox",
-  "meta.language-learning.desc": "在你的 Windows PC 上并排查看译文，帮助你跟上你正在学习的语言中的电影、播客、课程和通话。免费离线模式。"
+  "meta.language-learning.desc": "在你的 Windows PC 上并排查看译文，帮助你跟上你正在学习的语言中的电影、播客、课程和通话。免费离线模式。",
+  "footer.follow": "关注 DuoVox",
+  "use.video.title": "看看如何使用"
 }

@@ -595,7 +595,7 @@
   "suggest.no": "Nein, danke",
   "footer.press": "Pressekit",
   "home.faq.22": "Wie lege ich los?",
-  "home.faq.23": "Sehen Sie sich unser kurzes <a href=\"https://youtu.be/0zPZ4HyJcn4\">Erste-Schritte-Video</a> an. Es zeigt, wie Sie Ihre beiden Sprachen auswählen, festlegen, worauf DuoVox hört, die Untertitelung starten, das Layout ändern und alles andere im Menü finden. Jede andere Funktion hat ihr eigenes kurzes Video in unseren <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">Video-Tutorials</a>. Das Menü in der App enthält außerdem ein vollständiges Benutzerhandbuch und Hilfe.",
+  "home.faq.23": "Sehen Sie sich unser kurzes <a href=\"https://youtu.be/n8AfcJ3gj48\">Einstiegsvideo</a> an. Es zeigt, wie Sie auswählen, worauf DuoVox hört, Ihre zwei Sprachen festlegen, die Untertitelung starten, den Text vergrößern oder das Gespräch kopieren und zur vollständigen Ansicht mit allen Einstellungen wechseln. Jede weitere Funktion hat ihr eigenes kurzes Video in unseren <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">Video-Tutorials</a>. Das Menü in der App enthält außerdem eine vollständige Benutzeranleitung und Hilfe.",
   "nav.help": "Hilfe",
   "help.title": "Hilfe & Support",
   "help.intro": "Alles, was Sie für den Einstieg in DuoVox brauchen, und Antworten auf die häufigsten Probleme. Sie finden nicht, was Sie brauchen? Schreiben Sie an <a href=\"mailto:support@duovox.net\">support@duovox.net</a>.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Support kontaktieren",
   "help.card.contact.sub": "Ein Problem melden oder eine Idee senden",
   "help.start.title": "Erste Schritte",
-  "help.start.intro": "Dieses kurze Video zeigt, wie Sie Ihre zwei Sprachen auswählen, festlegen, worauf DuoVox hört, die Untertitelung starten, das Layout ändern und alles andere im Menü finden.",
+  "help.start.intro": "Dieses kurze Video zeigt, wie Sie auswählen, worauf DuoVox hört, Ihre zwei Sprachen festlegen, die Untertitelung starten, den Text vergrößern oder das Gespräch kopieren und zur vollständigen Ansicht mit allen Einstellungen wechseln.",
   "help.guide.title": "Benutzerhandbuch",
   "help.guide.intro": "Das DuoVox-Benutzerhandbuch erklärt jede Funktion mit Screenshots. Es ist auch in die App integriert: Öffnen Sie das Menü und wählen Sie Benutzerhandbuch.",
   "help.guide.lang": "Sprache des Handbuchs:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>E-Mail:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Bitte geben Sie Ihre App-Version und Geräte-ID an (Menü &rarr; Über DuoVox).",
   "help.contact.idea": "<strong>Ideen und Funktionswünsche:</strong> Öffnen Sie das Menü und wählen Sie <strong>Einen Vorschlag senden</strong>. Jede einzelne wird gelesen.",
   "meta.help.title": "Hilfe & Support - DuoVox | David Arthur Software",
-  "meta.help.desc": "Erste Schritte mit DuoVox: ein zweiminütiges Video, die vollständige Bedienungsanleitung online und als PDF, Antworten auf häufige Probleme und wie Sie den Support kontaktieren.",
+  "meta.help.desc": "Erste Schritte mit DuoVox: ein kurzes Video, die vollständige Benutzeranleitung online und als PDF, Antworten auf häufige Probleme und wie Sie den Support kontaktieren.",
   "home.who.interp": "<a href=\"interpreters.html\">Wie DuoVox Dolmetscherinnen und Dolmetschern hilft &rarr;</a>",
   "footer.interpreters": "Für Dolmetscherinnen und Dolmetscher",
   "interp.title": "Ihr Mithörer bei jedem Dolmetscheinsatz",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "Tipps für Lernende",
   "learn.faq.q1": "Welche Sprachen kann ich verwenden?",
   "meta.language-learning.title": "Eine Sprache mit Live-Untertiteln und Übersetzung lernen - DuoVox",
-  "meta.language-learning.desc": "Verfolgen Sie Filme, Podcasts, Unterricht und Anrufe in der Sprache, die Sie lernen, mit der Übersetzung nebeneinander auf Ihrem Windows-PC. Kostenloser Offline-Modus."
+  "meta.language-learning.desc": "Verfolgen Sie Filme, Podcasts, Unterricht und Anrufe in der Sprache, die Sie lernen, mit der Übersetzung nebeneinander auf Ihrem Windows-PC. Kostenloser Offline-Modus.",
+  "footer.follow": "DuoVox folgen",
+  "use.video.title": "Sehen Sie, wie es funktioniert"
 }

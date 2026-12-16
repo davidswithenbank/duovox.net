@@ -595,7 +595,7 @@
   "suggest.no": "Hayır, teşekkürler",
   "footer.press": "Basın kiti",
   "home.faq.22": "Nasıl başlayabilirim?",
-  "home.faq.23": "Kısa <a href=\"https://youtu.be/0zPZ4HyJcn4\">başlangıç videomuzu</a> izleyin. Videoda iki dilinizi nasıl seçeceğiniz, DuoVox’un neyi dinleyeceğini nasıl belirleyeceğiniz, altyazıları nasıl başlatacağınız, düzeni nasıl değiştireceğiniz ve diğer her şeyi menüde nasıl bulacağınız gösterilir. Diğer tüm özelliklerin de <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">video eğitimlerimizde</a> kendi kısa videoları vardır. Uygulamadaki menüde ayrıca kapsamlı bir Kullanım kılavuzu ve Yardım bölümü de bulunur.",
+  "home.faq.23": "Kısa <a href=\"https://youtu.be/n8AfcJ3gj48\">başlangıç videomuzu</a> izleyin. Bu videoda DuoVox'un neyi dinleyeceğini nasıl seçeceğiniz, iki dilinizi nasıl belirleyeceğiniz, altyazılamayı nasıl başlatacağınız, metni nasıl büyüteceğiniz veya konuşmayı nasıl kopyalayacağınız ve tüm ayarlar için tam görünüme nasıl geçeceğiniz gösterilir. Diğer tüm özelliklerin kendi kısa videoları <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">video eğitimlerimizde</a> yer alır. Uygulamadaki menüde ayrıca eksiksiz bir Kullanım kılavuzu ve Yardım da bulunur.",
   "nav.help": "Yardım",
   "help.title": "Yardım ve Destek",
   "help.intro": "DuoVox ile başlamanız için ihtiyacınız olan her şey ve en yaygın sorunlara yanıtlar. Aradığınızı bulamıyor musunuz? <a href=\"mailto:support@duovox.net\">support@duovox.net</a> adresine e-posta gönderin.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Destekle iletişime geçin",
   "help.card.contact.sub": "Bir sorunu bildirin veya bir fikir gönderin",
   "help.start.title": "Başlarken",
-  "help.start.intro": "Bu kısa video, iki dilinizi nasıl seçeceğinizi, DuoVox'un neyi dinleyeceğini nasıl seçeceğinizi, altyazıları nasıl başlatacağınızı, düzeni nasıl değiştireceğinizi ve menüde diğer her şeyi nasıl bulacağınızı gösterir.",
+  "help.start.intro": "Bu kısa video, DuoVox'un neyi dinleyeceğini nasıl seçeceğinizi, iki dilinizi nasıl belirleyeceğinizi, altyazılamayı nasıl başlatacağınızı, metni nasıl büyüteceğinizi veya konuşmayı nasıl kopyalayacağınızı ve tüm ayarlar için tam görünüme nasıl geçeceğinizi gösterir.",
   "help.guide.title": "Kullanım kılavuzu",
   "help.guide.intro": "DuoVox kullanım kılavuzu, ekran görüntüleriyle birlikte her özelliği açıklar. Ayrıca uygulamanın içine de yerleştirilmiştir: menüyü açın ve Kullanım kılavuzu'nu seçin.",
   "help.guide.lang": "Kılavuzun dili:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>E-posta:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Lütfen uygulama sürümünüzü ve cihaz kimliğinizi ekleyin (menü &rarr; DuoVox hakkında).",
   "help.contact.idea": "<strong>Fikirler ve özellik istekleri:</strong> menüyü açın ve <strong>Bir öneri gönder</strong> seçeneğini seçin. Her biri okunur.",
   "meta.help.title": "Yardım ve Destek - DuoVox | David Arthur Software",
-  "meta.help.desc": "DuoVox ile başlayın: iki dakikalık bir video, çevrimiçi ve PDF olarak tam kullanıcı kılavuzu, yaygın sorunlara yanıtlar ve destekle nasıl iletişime geçeceğiniz.",
+  "meta.help.desc": "DuoVox ile başlayın: kısa bir video, çevrimiçi ve PDF olarak eksiksiz kullanım kılavuzu, yaygın sorunlara yanıtlar ve destekle nasıl iletişime geçileceği.",
   "home.who.interp": "<a href=\"interpreters.html\">DuoVox tercümanlara nasıl yardımcı olur &rarr;</a>",
   "footer.interpreters": "Tercümanlar için",
   "interp.title": "Her görevde yanınızda dinleyen yardımcı",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "Öğrenenler için ipuçları",
   "learn.faq.q1": "Hangi dilleri kullanabilirim?",
   "meta.language-learning.title": "Canlı altyazı ve çeviriyle bir dil öğrenin - DuoVox",
-  "meta.language-learning.desc": "Öğrendiğiniz dildeki filmleri, podcast’leri, dersleri ve aramaları, çeviri Windows PC’nizde yan yana gösterilecek şekilde takip edin. Ücretsiz çevrimdışı mod."
+  "meta.language-learning.desc": "Öğrendiğiniz dildeki filmleri, podcast’leri, dersleri ve aramaları, çeviri Windows PC’nizde yan yana gösterilecek şekilde takip edin. Ücretsiz çevrimdışı mod.",
+  "footer.follow": "DuoVox'u takip edin",
+  "use.video.title": "Nasıl çalıştığını izleyin"
 }

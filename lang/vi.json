@@ -595,7 +595,7 @@
   "suggest.no": "Không, cảm ơn",
   "footer.press": "Bộ tài liệu báo chí",
   "home.faq.22": "Làm thế nào để bắt đầu?",
-  "home.faq.23": "Xem <a href=\"https://youtu.be/0zPZ4HyJcn4\">video bắt đầu nhanh</a> ngắn của chúng tôi. Video này cho thấy cách chọn hai ngôn ngữ của bạn, chọn những gì DuoVox sẽ nghe, bắt đầu tạo phụ đề, thay đổi bố cục và tìm mọi thứ khác trong menu. Mỗi tính năng khác cũng có video ngắn riêng trong <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">các video hướng dẫn</a> của chúng tôi. Menu trong ứng dụng cũng có User guide (hướng dẫn sử dụng) đầy đủ và Help (trợ giúp).",
+  "home.faq.23": "Xem <a href=\"https://youtu.be/n8AfcJ3gj48\">video bắt đầu nhanh</a> ngắn của chúng tôi. Video này hướng dẫn cách chọn nội dung DuoVox sẽ nghe, chọn hai ngôn ngữ của bạn, bắt đầu tạo phụ đề, làm văn bản lớn hơn hoặc sao chép cuộc trò chuyện, và chuyển sang chế độ xem đầy đủ để sử dụng mọi cài đặt. Mỗi tính năng khác đều có video ngắn riêng trong <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">các video hướng dẫn</a> của chúng tôi. Menu trong ứng dụng cũng có Hướng dẫn sử dụng đầy đủ và Trợ giúp.",
   "nav.help": "Trợ giúp",
   "help.title": "Trợ giúp & Hỗ trợ",
   "help.intro": "Mọi thứ bạn cần để bắt đầu với DuoVox, cùng câu trả lời cho những vấn đề thường gặp nhất. Không tìm thấy điều bạn cần? Hãy gửi email tới <a href=\"mailto:support@duovox.net\">support@duovox.net</a>.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Liên hệ hỗ trợ",
   "help.card.contact.sub": "Báo cáo sự cố hoặc gửi ý tưởng",
   "help.start.title": "Bắt đầu",
-  "help.start.intro": "Video ngắn này cho thấy cách chọn hai ngôn ngữ, chọn nội dung mà DuoVox sẽ nghe, bắt đầu tạo phụ đề, thay đổi bố cục và tìm mọi thứ khác trong menu.",
+  "help.start.intro": "Video ngắn này hướng dẫn cách chọn nội dung DuoVox sẽ nghe, chọn hai ngôn ngữ của bạn, bắt đầu tạo phụ đề, làm văn bản lớn hơn hoặc sao chép cuộc trò chuyện, và chuyển sang chế độ xem đầy đủ để sử dụng mọi cài đặt.",
   "help.guide.title": "Hướng dẫn sử dụng",
   "help.guide.intro": "Hướng dẫn sử dụng DuoVox giải thích mọi tính năng, kèm ảnh chụp màn hình. Hướng dẫn này cũng được tích hợp ngay trong ứng dụng: mở menu và chọn User guide.",
   "help.guide.lang": "Ngôn ngữ của hướng dẫn:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>Email:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Vui lòng bao gồm phiên bản ứng dụng và ID thiết bị của bạn (menu &rarr; About DuoVox).",
   "help.contact.idea": "<strong>Ý tưởng và yêu cầu tính năng:</strong> mở menu và chọn <strong>Send a suggestion</strong>. Tất cả đều được đọc.",
   "meta.help.title": "Trợ giúp & Hỗ trợ - DuoVox | David Arthur Software",
-  "meta.help.desc": "Bắt đầu với DuoVox: video dài hai phút, hướng dẫn sử dụng đầy đủ trực tuyến và dưới dạng PDF, câu trả lời cho các sự cố thường gặp, và cách liên hệ bộ phận hỗ trợ.",
+  "meta.help.desc": "Bắt đầu với DuoVox: một video ngắn, hướng dẫn sử dụng đầy đủ trực tuyến và dưới dạng PDF, câu trả lời cho các vấn đề thường gặp, và cách liên hệ bộ phận hỗ trợ.",
   "home.who.interp": "<a href=\"interpreters.html\">DuoVox hỗ trợ phiên dịch viên như thế nào &rarr;</a>",
   "footer.interpreters": "Dành cho phiên dịch viên",
   "interp.title": "Trợ lý lắng nghe cho mọi ca phiên dịch",
@@ -1677,5 +1677,7 @@
   "learn.faq.q1": "Tôi có thể dùng những ngôn ngữ nào?",
   "meta.language-learning.title": "Học ngôn ngữ với phụ đề trực tiếp và bản dịch - DuoVox",
   "lcalt.lc.f1": "Free và được tích hợp sẵn trong Windows.",
-  "meta.language-learning.desc": "Theo dõi phim, podcast, bài học và cuộc gọi bằng ngôn ngữ bạn đang học, với bản dịch hiển thị song song trên PC Windows của bạn. Chế độ ngoại tuyến Free."
+  "meta.language-learning.desc": "Theo dõi phim, podcast, bài học và cuộc gọi bằng ngôn ngữ bạn đang học, với bản dịch hiển thị song song trên PC Windows của bạn. Chế độ ngoại tuyến Free.",
+  "footer.follow": "Theo dõi DuoVox",
+  "use.video.title": "Xem cách hoạt động"
 }

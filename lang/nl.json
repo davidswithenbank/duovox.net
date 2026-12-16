@@ -595,7 +595,7 @@
   "suggest.no": "Nee, bedankt",
   "footer.press": "Perskit",
   "home.faq.22": "Hoe begin ik?",
-  "home.faq.23": "Bekijk onze korte <a href=\"https://youtu.be/0zPZ4HyJcn4\">video om aan de slag te gaan</a>. Daarin zie je hoe je je twee talen kiest, kiest waar DuoVox naar luistert, de ondertiteling start, de lay-out wijzigt en al het andere in het menu vindt. Elke andere functie heeft een eigen korte video in onze <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">videotutorials</a>. Het menu in de app bevat ook een volledige Gebruikershandleiding en Hulp.",
+  "home.faq.23": "Bekijk onze korte <a href=\"https://youtu.be/n8AfcJ3gj48\">video om te beginnen</a>. Daarin zie je hoe je kiest waar DuoVox naar luistert, je twee talen kiest, ondertiteling start, de tekst groter maakt of het gesprek kopieert, en overschakelt naar de volledige weergave voor alle instellingen. Elke andere functie heeft een eigen korte video in onze <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">videotutorials</a>. Het menu in de app bevat ook een volledige gebruikershandleiding en Help.",
   "nav.help": "Help",
   "help.title": "Help & ondersteuning",
   "help.intro": "Alles wat je nodig hebt om met DuoVox te beginnen, en antwoorden op de meest voorkomende problemen. Kun je niet vinden wat je nodig hebt? Mail naar <a href=\"mailto:support@duovox.net\">support@duovox.net</a>.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Contact opnemen met ondersteuning",
   "help.card.contact.sub": "Meld een probleem of stuur een idee",
   "help.start.title": "Aan de slag",
-  "help.start.intro": "Deze korte video laat zien hoe je je twee talen kiest, kiest waar DuoVox naar luistert, ondertiteling start, de lay-out wijzigt en al het andere in het menu vindt.",
+  "help.start.intro": "Deze korte video laat zien hoe je kiest waar DuoVox naar luistert, je twee talen kiest, ondertiteling start, de tekst groter maakt of het gesprek kopieert, en overschakelt naar de volledige weergave voor alle instellingen.",
   "help.guide.title": "Gebruikershandleiding",
   "help.guide.intro": "De DuoVox-gebruikershandleiding legt elke functie uit, met schermafbeeldingen. De handleiding zit ook in de app ingebouwd: open het menu en kies Gebruikershandleiding.",
   "help.guide.lang": "Taal van de handleiding:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>E-mail:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Vermeld alsjeblieft je appversie en apparaat-ID (menu &rarr; Over DuoVox).",
   "help.contact.idea": "<strong>Ideeën en functieverzoeken:</strong> open het menu en kies <strong>Een suggestie sturen</strong>. Alles wordt gelezen.",
   "meta.help.title": "Hulp & ondersteuning - DuoVox | David Arthur Software",
-  "meta.help.desc": "Aan de slag met DuoVox: een video van twee minuten, de volledige gebruikershandleiding online en als pdf, antwoorden op veelvoorkomende problemen en hoe je contact opneemt met ondersteuning.",
+  "meta.help.desc": "Ga aan de slag met DuoVox: een korte video, de volledige gebruikershandleiding online en als pdf, antwoorden op veelvoorkomende problemen, en hoe je contact opneemt met support.",
   "home.who.interp": "<a href=\"interpreters.html\">Hoe DuoVox tolken helpt &rarr;</a>",
   "footer.interpreters": "Voor tolken",
   "interp.title": "Je luisterhulp bij elke tolkopdracht",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "Tips voor leerders",
   "learn.faq.q1": "Welke talen kan ik gebruiken?",
   "meta.language-learning.title": "Leer een taal met live ondertiteling en vertaling - DuoVox",
-  "meta.language-learning.desc": "Volg films, podcasts, lessen en gesprekken in de taal die je leert, met de vertaling ernaast op je Windows-pc. Gratis offline modus."
+  "meta.language-learning.desc": "Volg films, podcasts, lessen en gesprekken in de taal die je leert, met de vertaling ernaast op je Windows-pc. Gratis offline modus.",
+  "footer.follow": "Volg DuoVox",
+  "use.video.title": "Bekijk hoe het werkt"
 }

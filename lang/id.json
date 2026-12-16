@@ -595,7 +595,7 @@
   "suggest.no": "Tidak, terima kasih",
   "footer.press": "Kit pers",
   "home.faq.22": "Bagaimana cara memulainya?",
-  "home.faq.23": "Tonton <a href=\"https://youtu.be/0zPZ4HyJcn4\">video memulai singkat kami</a>. Video ini menunjukkan cara memilih dua bahasa Anda, memilih apa yang didengarkan DuoVox, memulai caption, mengubah tata letak, dan menemukan hal lainnya di menu. Setiap fitur lainnya memiliki video singkatnya sendiri dalam <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">tutorial video</a> kami. Menu di aplikasi juga memiliki User guide (panduan pengguna) lengkap dan Help (bantuan).",
+  "home.faq.23": "Tonton <a href=\"https://youtu.be/n8AfcJ3gj48\">video singkat untuk memulai</a> kami. Video ini menunjukkan cara memilih apa yang didengarkan DuoVox, memilih dua bahasa Anda, memulai subtitle langsung, memperbesar teks atau menyalin percakapan, dan beralih ke tampilan lengkap untuk setiap pengaturan. Setiap fitur lainnya memiliki video singkatnya sendiri di <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">tutorial video</a> kami. Menu di aplikasi juga memiliki Panduan Pengguna lengkap dan Bantuan.",
   "nav.help": "Bantuan",
   "help.title": "Bantuan & Dukungan",
   "help.intro": "Semua yang Anda perlukan untuk mulai menggunakan DuoVox, dan jawaban untuk masalah yang paling umum. Tidak menemukan yang Anda butuhkan? Kirim email ke <a href=\"mailto:support@duovox.net\">support@duovox.net</a>.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Hubungi dukungan",
   "help.card.contact.sub": "Laporkan masalah atau kirim ide",
   "help.start.title": "Mulai menggunakan",
-  "help.start.intro": "Video singkat ini menunjukkan cara memilih dua bahasa Anda, memilih apa yang didengarkan DuoVox, memulai caption, mengubah tata letak, dan menemukan semua yang lain di menu.",
+  "help.start.intro": "Video singkat ini menunjukkan cara memilih apa yang didengarkan DuoVox, memilih dua bahasa Anda, memulai subtitle langsung, memperbesar teks atau menyalin percakapan, dan beralih ke tampilan lengkap untuk setiap pengaturan.",
   "help.guide.title": "Panduan pengguna",
   "help.guide.intro": "Panduan pengguna DuoVox menjelaskan setiap fitur, disertai tangkapan layar. Panduan ini juga sudah terintegrasi di dalam aplikasi: buka menu lalu pilih User guide.",
   "help.guide.lang": "Bahasa panduan:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>Email:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Harap sertakan versi aplikasi dan ID perangkat Anda (menu &rarr; About DuoVox).",
   "help.contact.idea": "<strong>Ide dan permintaan fitur:</strong> buka menu dan pilih <strong>Send a suggestion</strong>. Semuanya dibaca.",
   "meta.help.title": "Bantuan & Dukungan - DuoVox | David Arthur Software",
-  "meta.help.desc": "Mulai menggunakan DuoVox: video dua menit, panduan pengguna lengkap secara online dan sebagai PDF, jawaban untuk masalah umum, dan cara menghubungi dukungan.",
+  "meta.help.desc": "Mulai menggunakan DuoVox: video singkat, panduan pengguna lengkap secara online dan dalam bentuk PDF, jawaban untuk masalah umum, dan cara menghubungi dukungan.",
   "home.who.interp": "<a href=\"interpreters.html\">Bagaimana DuoVox membantu para interpreter &rarr;</a>",
   "footer.interpreters": "Untuk interpreter",
   "interp.title": "Pendamping dengar Anda di setiap tugas",
@@ -1677,5 +1677,7 @@
   "learn.faq.q1": "Bahasa apa saja yang bisa saya gunakan?",
   "meta.language-learning.title": "Belajar bahasa dengan caption langsung dan terjemahan - DuoVox",
   "lcalt.lc.f1": "Free dan terpasang di Windows.",
-  "meta.language-learning.desc": "Ikuti film, podcast, pelajaran, dan panggilan dalam bahasa yang sedang Anda pelajari, dengan terjemahan berdampingan di PC Windows Anda. Mode offline Free."
+  "meta.language-learning.desc": "Ikuti film, podcast, pelajaran, dan panggilan dalam bahasa yang sedang Anda pelajari, dengan terjemahan berdampingan di PC Windows Anda. Mode offline Free.",
+  "footer.follow": "Ikuti DuoVox",
+  "use.video.title": "Lihat cara kerjanya"
 }

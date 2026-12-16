@@ -595,7 +595,7 @@
   "suggest.no": "結構です",
   "footer.press": "プレスキット",
   "home.faq.22": "どうやって始めればよいですか？",
-  "home.faq.23": "短い<a href=\"https://youtu.be/0zPZ4HyJcn4\">使い始めの動画</a>をご覧ください。2つの言語の選び方、DuoVoxに何を聞き取らせるかの選び方、字幕表示の開始方法、レイアウトの変更方法、そしてメニュー内のその他すべての機能の見つけ方を紹介しています。その他の各機能についても、それぞれ短い動画を<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">動画チュートリアル</a>でご覧いただけます。アプリのメニューには、完全なユーザーガイドとヘルプもあります。",
+  "home.faq.23": "短い<a href=\"https://youtu.be/n8AfcJ3gj48\">使い方動画</a>をご覧ください。DuoVoxで何を聞き取るかを選び、2つの言語を選択し、字幕表示を開始し、文字を大きくしたり会話をコピーしたり、さらにすべての設定があるフル表示に切り替える方法を紹介しています。ほかの機能についても、それぞれ短い動画を<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">動画チュートリアル</a>でご覧いただけます。アプリ内のメニューには、完全なユーザーガイドとヘルプもあります。",
   "nav.help": "ヘルプ",
   "help.title": "ヘルプとサポート",
   "help.intro": "DuoVoxを使い始めるために必要な情報と、よくある問題への回答をまとめています。必要な情報が見つかりませんか？ <a href=\"mailto:support@duovox.net\">support@duovox.net</a> までメールでお問い合わせください。",
@@ -608,7 +608,7 @@
   "help.card.contact": "サポートに連絡",
   "help.card.contact.sub": "問題を報告したり、アイデアを送ったりできます",
   "help.start.title": "使い始める",
-  "help.start.intro": "この短い動画では、2つの言語の選び方、DuoVoxに何を聞き取らせるかの選び方、字幕の開始方法、レイアウトの変更方法、その他すべての項目をメニューから見つける方法を紹介します。",
+  "help.start.intro": "この短い動画では、DuoVoxで何を聞き取るかを選び、2つの言語を選択し、字幕表示を開始し、文字を大きくしたり会話をコピーしたり、さらにすべての設定があるフル表示に切り替える方法を紹介しています。",
   "help.guide.title": "ユーザーガイド",
   "help.guide.intro": "DuoVoxのユーザーガイドでは、すべての機能をスクリーンショット付きで説明しています。ガイドはアプリ内にも組み込まれています。メニューを開いて「ユーザーガイド」を選んでください。",
   "help.guide.lang": "ガイドの言語:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>メール:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>。アプリのバージョンとデバイス ID（メニュー &rarr; DuoVox について）を記載してください。",
   "help.contact.idea": "<strong>アイデアと機能リクエスト:</strong> メニューを開いて <strong>提案を送信</strong> を選んでください。すべて目を通しています。",
   "meta.help.title": "ヘルプとサポート - DuoVox | David Arthur Software",
-  "meta.help.desc": "DuoVoxの使い始めに役立つ情報をご覧ください。2分間の動画、オンライン版とPDF版の完全なユーザーガイド、よくある問題への回答、サポートへの連絡方法を掲載しています。",
+  "meta.help.desc": "DuoVoxの使い始めに役立つ情報です。短い動画、オンライン版とPDF版の完全なユーザーガイド、よくある問題への回答、サポートへの連絡方法をご案内します。",
   "home.who.interp": "<a href=\"interpreters.html\">DuoVoxが通訳者をどう支援するか &rarr;</a>",
   "footer.interpreters": "通訳者向け",
   "interp.title": "あらゆる通訳案件で、横で聞き取るもうひとつの耳",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "学習者向けのヒント",
   "learn.faq.q1": "どの言語が使えますか？",
   "meta.language-learning.title": "ライブ字幕と翻訳で語学学習 - DuoVox",
-  "meta.language-learning.desc": "学習中の言語で映画、ポッドキャスト、レッスン、通話を、Windows PCで翻訳を並べて追えます。無料のオフラインモード。"
+  "meta.language-learning.desc": "学習中の言語で映画、ポッドキャスト、レッスン、通話を、Windows PCで翻訳を並べて追えます。無料のオフラインモード。",
+  "footer.follow": "DuoVoxをフォロー",
+  "use.video.title": "使い方を見る"
 }

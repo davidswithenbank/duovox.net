@@ -13,7 +13,7 @@
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="icon.png">
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -97,6 +97,13 @@
 
     <p style="margin-top:2rem;" data-i18n-html="calls.more">Which languages are covered on each plan? <a href="languages.html">See the language list</a>.</p>
 
+    <!-- 16 Dec 2026: how-to video (click to load: nothing comes from YouTube until play is pressed) -->
+    <h2 id="howto" data-i18n="use.video.title">Watch how it works</h2>
+    <div class="video-frame" data-video="KfeRgalT3Jk">
+        <button class="video-play" type="button" aria-labelledby="howto"><img src="img/howto-discord-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="video-play-icon" aria-hidden="true"></span></button>
+    </div>
+    <p class="video-note"><span data-i18n="home.video.note">Plays from YouTube.</span> <a href="https://youtu.be/KfeRgalT3Jk" data-i18n="home.video.link">Watch on YouTube</a></p>
+
     <!-- 15 Dec 2026 (audit): links to the other use pages + a second Store button -->
     <h2 data-i18n="use.more.title">Also translate</h2>
     <ul class="use-more">
@@ -122,6 +129,11 @@
 <!-- Footer -->
 <footer class="footer">
     <div class="footer-inner">
+        <div class="follow"><span data-i18n="footer.follow">Follow DuoVox</span>
+            <a href="https://www.youtube.com/@DuoVoxApp" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg>YouTube</a>
+            <a href="https://www.linkedin.com/company/duovox-app/" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3a3.2 3.2 0 0 1 2.9-1.6c3 0 3.6 2 3.6 4.6z"/></svg>LinkedIn</a>
+            <a href="https://www.tiktok.com/@duovoxapp" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9.1a6.3 6.3 0 1 0 5.4 6.2V8.6a8 8 0 0 0 4.7 1.5V6.8a4.7 4.7 0 0 1-4.7-4.8z"/></svg>TikTok</a>
+        </div>
         <div class="footer-links">
             <a href="https://davidarthur.app/about/" data-i18n="footer.about">About us</a>
             <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
@@ -141,6 +153,7 @@
 <script src="i18n.js"></script>
 <script src="prices.js?v=3"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6da9362d8d7f49fc913578849ffbc7bb"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(function(){var f=document.querySelector('.video-frame');if(!f)return;f.querySelector('.video-play').addEventListener('click',function(){var p=document.createElement('iframe');p.src='https://www.youtube-nocookie.com/embed/'+f.getAttribute('data-video')+'?autoplay=1&rel=0';p.title=document.getElementById('howto').textContent;p.allow='autoplay; encrypted-media; picture-in-picture';p.allowFullscreen=true;f.innerHTML='';f.appendChild(p);});})();</script>
 <script src="/store-click.js" defer></script>
 </body>
 </html>

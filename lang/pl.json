@@ -595,7 +595,7 @@
   "suggest.no": "Nie, dziękuję",
   "footer.press": "Materiały prasowe",
   "home.faq.22": "Jak zacząć?",
-  "home.faq.23": "Obejrzyj nasz krótki <a href=\"https://youtu.be/0zPZ4HyJcn4\">film wprowadzający</a>. Pokazuje, jak wybrać dwa języki, zdecydować, czego DuoVox ma słuchać, rozpocząć tworzenie napisów, zmienić układ oraz znaleźć wszystko inne w menu. Każda inna funkcja ma swój własny krótki film w naszych <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">samouczkach wideo</a>. Menu w aplikacji zawiera również pełny przewodnik użytkownika i pomoc.",
+  "home.faq.23": "Obejrzyj nasz krótki <a href=\"https://youtu.be/n8AfcJ3gj48\">film na początek</a>. Pokazuje, jak wybrać, czego DuoVox ma słuchać, ustawić dwa języki, rozpocząć wyświetlanie napisów, powiększyć tekst lub skopiować rozmowę oraz przełączyć się do pełnego widoku, aby uzyskać dostęp do wszystkich ustawień. Każda inna funkcja ma swój krótki film w naszych <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">samouczkach wideo</a>. Menu w aplikacji zawiera też pełny podręcznik użytkownika i pomoc.",
   "nav.help": "Pomoc",
   "help.title": "Pomoc i wsparcie",
   "help.intro": "Wszystko, czego potrzebujesz, aby zacząć korzystać z DuoVox, oraz odpowiedzi na najczęstsze problemy. Nie możesz znaleźć tego, czego potrzebujesz? Napisz na <a href=\"mailto:support@duovox.net\">support@duovox.net</a>.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Kontakt ze wsparciem",
   "help.card.contact.sub": "Zgłoś problem lub prześlij pomysł",
   "help.start.title": "Pierwsze kroki",
-  "help.start.intro": "Ten krótki film pokazuje, jak wybrać dwa języki, wybrać, czego DuoVox ma nasłuchiwać, uruchomić napisy, zmienić układ i znaleźć wszystko pozostałe w menu.",
+  "help.start.intro": "Ten krótki film pokazuje, jak wybrać, czego DuoVox ma słuchać, ustawić dwa języki, rozpocząć wyświetlanie napisów, powiększyć tekst lub skopiować rozmowę oraz przełączyć się do pełnego widoku, aby uzyskać dostęp do wszystkich ustawień.",
   "help.guide.title": "Instrukcja użytkownika",
   "help.guide.intro": "Przewodnik użytkownika DuoVox wyjaśnia każdą funkcję i zawiera zrzuty ekranu. Jest też wbudowany w aplikację: otwórz menu i wybierz Przewodnik użytkownika.",
   "help.guide.lang": "Język instrukcji:",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>E-mail:</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Podaj wersję aplikacji i identyfikator urządzenia (menu &rarr; O DuoVox).",
   "help.contact.idea": "<strong>Pomysły i prośby o nowe funkcje:</strong> otwórz menu i wybierz <strong>Wyślij sugestię</strong>. Każda sugestia jest czytana.",
   "meta.help.title": "Pomoc i wsparcie - DuoVox | David Arthur Software",
-  "meta.help.desc": "Zacznij korzystać z DuoVox: dwuminutowy film, pełna instrukcja użytkownika online i w PDF, odpowiedzi na typowe problemy oraz informacje, jak skontaktować się ze wsparciem.",
+  "meta.help.desc": "Zacznij korzystać z DuoVox: krótki film, pełny podręcznik użytkownika online i w PDF, odpowiedzi na częste problemy oraz informacje, jak skontaktować się z pomocą techniczną.",
   "home.who.interp": "<a href=\"interpreters.html\">Jak DuoVox pomaga tłumaczom ustnym &rarr;</a>",
   "footer.interpreters": "Dla tłumaczy ustnych",
   "interp.title": "Twoja dodatkowa para uszu przy każdym zleceniu",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "Wskazówki dla uczących się",
   "learn.faq.q1": "Jakich języków mogę używać?",
   "meta.language-learning.title": "Ucz się języka z napisami na żywo i tłumaczeniem - DuoVox",
-  "meta.language-learning.desc": "Śledź filmy, podcasty, lekcje i rozmowy w języku, którego się uczysz, z tłumaczeniem obok siebie na Twoim komputerze z Windows. Bezpłatny tryb offline."
+  "meta.language-learning.desc": "Śledź filmy, podcasty, lekcje i rozmowy w języku, którego się uczysz, z tłumaczeniem obok siebie na Twoim komputerze z Windows. Bezpłatny tryb offline.",
+  "footer.follow": "Obserwuj DuoVox",
+  "use.video.title": "Zobacz, jak to działa"
 }

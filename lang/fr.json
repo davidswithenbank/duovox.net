@@ -595,7 +595,7 @@
   "suggest.no": "Non merci",
   "footer.press": "Kit presse",
   "home.faq.22": "Comment puis-je commencer ?",
-  "home.faq.23": "Regardez notre courte <a href=\"https://youtu.be/0zPZ4HyJcn4\">vidéo de prise en main</a>. Elle montre comment choisir vos deux langues, choisir ce que DuoVox écoute, démarrer le sous-titrage, modifier la mise en page et trouver tout le reste dans le menu. Chaque autre fonctionnalité a sa propre courte vidéo dans nos <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">tutoriels vidéo</a>. Le menu de l’application contient aussi le Guide de l'utilisateur complet et l’Aide.",
+  "home.faq.23": "Regardez notre courte <a href=\"https://youtu.be/n8AfcJ3gj48\">vidéo de prise en main</a>. Elle montre comment choisir ce que DuoVox écoute, sélectionner vos deux langues, démarrer le sous-titrage, agrandir le texte ou copier la conversation, et passer à la vue complète pour accéder à tous les réglages. Toutes les autres fonctionnalités ont leur propre courte vidéo dans nos <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">tutoriels vidéo</a>. Le menu de l’application contient aussi un guide d’utilisation complet et de l’aide.",
   "nav.help": "Aide",
   "help.title": "Aide et support",
   "help.intro": "Tout ce qu’il vous faut pour démarrer avec DuoVox, ainsi que des réponses aux problèmes les plus courants. Vous ne trouvez pas ce qu’il vous faut ? Envoyez un e-mail à <a href=\"mailto:support@duovox.net\">support@duovox.net</a>.",
@@ -608,7 +608,7 @@
   "help.card.contact": "Contacter le support",
   "help.card.contact.sub": "Signaler un problème ou envoyer une idée",
   "help.start.title": "Premiers pas",
-  "help.start.intro": "Cette courte vidéo montre comment choisir vos deux langues, choisir ce que DuoVox écoute, démarrer le sous-titrage, modifier la disposition et trouver tout le reste dans le menu.",
+  "help.start.intro": "Cette courte vidéo montre comment choisir ce que DuoVox écoute, sélectionner vos deux langues, démarrer le sous-titrage, agrandir le texte ou copier la conversation, et passer à la vue complète pour accéder à tous les réglages.",
   "help.guide.title": "Guide d’utilisation",
   "help.guide.intro": "Le guide d’utilisation de DuoVox explique chaque fonctionnalité, avec des captures d’écran. Il est aussi intégré à l’application : ouvrez le menu et choisissez Guide d’utilisation.",
   "help.guide.lang": "Langue du guide :",
@@ -640,7 +640,7 @@
   "help.contact.email": "<strong>E-mail :</strong> <a href=\"mailto:support@duovox.net\">support@duovox.net</a>. Veuillez indiquer la version de votre application et l’ID de votre appareil (menu &rarr; À propos de DuoVox).",
   "help.contact.idea": "<strong>Idées et demandes de fonctionnalités :</strong> ouvrez le menu et choisissez <strong>Envoyer une suggestion</strong>. Elles sont toutes lues.",
   "meta.help.title": "Aide et support - DuoVox | David Arthur Software",
-  "meta.help.desc": "Premiers pas avec DuoVox : une vidéo de deux minutes, le guide d’utilisation complet en ligne et en PDF, des réponses aux problèmes courants et comment contacter le support.",
+  "meta.help.desc": "Démarrez avec DuoVox : une courte vidéo, le guide d’utilisation complet en ligne et en PDF, des réponses aux problèmes courants et comment contacter l’assistance.",
   "home.who.interp": "<a href=\"interpreters.html\">Comment DuoVox aide les interprètes &rarr;</a>",
   "footer.interpreters": "Pour les interprètes",
   "interp.title": "L’assistant d’écoute à vos côtés à chaque mission",
@@ -1677,5 +1677,7 @@
   "learn.tips.title": "Conseils pour les apprenants",
   "learn.faq.q1": "Quelles langues puis-je utiliser ?",
   "meta.language-learning.title": "Apprenez une langue avec des sous-titres en direct et la traduction - DuoVox",
-  "meta.language-learning.desc": "Suivez des films, des podcasts, des leçons et des appels dans la langue que vous apprenez, avec la traduction côte à côte sur votre PC Windows. Mode hors ligne gratuit."
+  "meta.language-learning.desc": "Suivez des films, des podcasts, des leçons et des appels dans la langue que vous apprenez, avec la traduction côte à côte sur votre PC Windows. Mode hors ligne gratuit.",
+  "footer.follow": "Suivez DuoVox",
+  "use.video.title": "Regardez comment ça marche"
 }
