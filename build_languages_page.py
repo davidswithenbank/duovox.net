@@ -398,10 +398,11 @@ if _translate_only:
     _word = "One exception" if len(_translate_only) == 1 else "Two exceptions" if len(_translate_only) == 2 \
             else "%d exceptions" % len(_translate_only)
     _plural = "" if len(_translate_only) == 1 else "s"
-    _sentence = ("%s worth naming: <b>%s</b> can be translated <i>into</i>, so you can read %s, but "
-                 "DuoVox cannot yet caption speech in %s &mdash; on any plan."
-                 % (_word, "</b> and <b>".join(_translate_only), _names,
-                    "it" if len(_translate_only) == 1 else "either" if len(_translate_only) == 2 else "them"))
+    # 17 Dec 2026 (David): say plainly it works ONE WAY - translation into it from what others say, never from it.
+    _sentence = ("%s worth naming: <b>%s</b> works one way only. DuoVox can translate what other people say "
+                 "<i>into</i> %s, so a %s reader can follow them, but it cannot caption anyone speaking %s, on any "
+                 "plan, so it cannot translate <i>from</i> %s."
+                 % (_word, "</b> and <b>".join(_translate_only), _names, _names, _names, _names))
 else:
     _sentence = ("Every language listed above can be both captioned and translated on at least one "
                  "plan.")
