@@ -189,7 +189,6 @@
   "lang.foot.cta": "See plans and pricing",
   "lang.foot.offline": "Free runs entirely on your device and never sends audio anywhere. Standard and Professional use online services for higher accuracy, and fall back to on-device processing if the connection drops.",
   "lang.foot.pair": "Both sides of a conversation need to be supported by the plan you choose. If either language is unavailable on a plan, that speaker will not be captioned.",
-  "lang.foot.translateonly": "Two exceptions worth naming: Latvian and Lithuanian can be translated into, so you can read Latvian and Lithuanian, but DuoVox cannot yet caption speech in either — on any plan.",
   "lang.foot.variants": "Regional variants (for example Traditional Chinese and British English) are selected separately in the app and are not listed individually here.",
   "lang.free.sub": "Runs entirely on your device. No internet needed, no audio ever leaves your computer.",
   "lang.free.title": "Free",

@@ -392,6 +392,17 @@ _translate_only = [eng for (code, eng, native, st, note) in rows_free
 _never = [eng for (code, eng, native, st, note) in rows_free
           if st == "no" and code not in ONLINE and base(code) not in MT]
 
+# 21 Dec 2026 (14.0.16, David: "hide these 4 languages on paid plans"): MainViewModel.HiddenOnPaid. A translate-only
+# language hidden on every paid plan can no longer be translated INTO either, so it is not offered at all: drop it from
+# the sentence AND from the total (68 -> 67). Esperanto/Kyrgyz/Tajik stay - Free captions them on the device.
+_hop = re.search(r"HiddenOnPaid\s*=\s*\{(.*?)\};", read(r"CaptionOverlay\ViewModels\MainViewModel.cs"), re.S)
+if not _hop:
+    sys.exit("could not find MainViewModel.HiddenOnPaid")
+HIDDEN_ON_PAID = re.findall(r'"([^"]+)"', _hop.group(1))
+_gone = [n for n in _translate_only if n in HIDDEN_ON_PAID]
+_translate_only = [n for n in _translate_only if n not in HIDDEN_ON_PAID]
+N_TOTAL -= len(_gone)
+
 if _translate_only:
     _names = (" and ".join(_translate_only) if len(_translate_only) < 3
               else ", ".join(_translate_only[:-1]) + " and " + _translate_only[-1])
@@ -404,12 +415,15 @@ if _translate_only:
                  "plan, so it cannot translate <i>from</i> %s."
                  % (_word, "</b> and <b>".join(_translate_only), _names, _names, _names, _names))
 else:
-    _sentence = ("Every language listed above can be both captioned and translated on at least one "
-                 "plan.")
+    _sentence = ""   # 21 Dec 2026: no exception left to name - the footnote is dropped (see the replace below)
 if _never:
     _sentence += (" <b>%s</b> %s offered in the app but cannot currently be captioned or translated."
                   % (", ".join(_never), "is" if len(_never) == 1 else "are"))
 
+_sentence = _sentence.strip()
+if not _sentence:
+    HTML = re.sub(r'[ \t]*<p class="lc-foot" data-i18n-html="lang\.foot\.translateonly">\{TRANSLATE_ONLY_SENTENCE\}</p>\r?\n',
+                  "", HTML)
 html = (HTML.replace("__COLS__", cols)
             .replace("{TRANSLATE_ONLY_SENTENCE}", _sentence)
             .replace("{N_TOTAL}", str(N_TOTAL))
