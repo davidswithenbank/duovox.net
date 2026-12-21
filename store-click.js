@@ -29,14 +29,22 @@
 // never a person; it is read from the page's own address and kept nowhere (no cookie, no storage). Anything that is not
 // 1-20 letters and digits is ignored, and links with any other cid (duovoxbuy) are left alone; per-page cids (dvzoom, dvdiscord...) are replaced like duovoxnet. The change is made when the
 // link is pressed, in time for a click, a middle click, the right-click menu and the keyboard.
+// Microsoft Ads (21 Dec 2026): a visitor whose address has msclkid (Microsoft adds it to every ad click) and no cid of its
+// own gets cid=msads, on duovoxbuy links too, so Partner Center can count Store installs from the ads. Same rules: the
+// msclkid value is never read, sent or kept; nothing is stored.
 (function () {
-	var cid = '';
-	try { cid = (new URLSearchParams(location.search).get('cid') || '').toLowerCase(); } catch (err) { return; }
+	var cid = '', ad = false;
+	try {
+		var q = new URLSearchParams(location.search);
+		cid = (q.get('cid') || '').toLowerCase();
+		if (!cid && q.has('msclkid')) { cid = 'msads'; ad = true; }
+	} catch (err) { return; }
 	if (!/^[a-z0-9]{1,20}$/.test(cid)) return;
+	var re = ad ? /([?&]cid=)(?:duovoxnet|duovoxbuy|dv[a-z0-9]{1,18})(?=&|#|$)/ : /([?&]cid=)(?:duovoxnet|dv[a-z0-9]{1,18})(?=&|#|$)/;
 	function carry(e) {
 		try {
 			var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.microsoft.com/detail/"]') : null;
-			if (a) a.href = a.href.replace(/([?&]cid=)(?:duovoxnet|dv[a-z0-9]{1,18})(?=&|#|$)/, '$1' + cid);
+			if (a) a.href = a.href.replace(re, '$1' + cid);
 		} catch (err) { /* must never break the link */ }
 	}
 	['pointerdown', 'focusin', 'click'].forEach(function (t) { document.addEventListener(t, carry, true); });
