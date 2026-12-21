@@ -152,6 +152,7 @@
             if (!ph || !p || !(h > 1)) continue;
             var t = p.sym + (p.v / h).toFixed(2);
             if (ph.textContent !== t) ph.textContent = t;
+            if (ph.parentNode.hidden) ph.parentNode.hidden = false;   // shown only once the price is in, so the page never reads "$16.99 per hour"
         }
         var saves = dlg.querySelectorAll(".save[data-save-of]");
         for (var j = 0; j < saves.length; j++) {
