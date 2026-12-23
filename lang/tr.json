@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "Canlı altyazı ve çeviriyle bir dil öğrenin - DuoVox",
   "meta.language-learning.desc": "Öğrendiğiniz dildeki filmleri, podcast’leri, dersleri ve aramaları, çeviri Windows PC’nizde yan yana gösterilecek şekilde takip edin. Ücretsiz çevrimdışı mod.",
   "footer.follow": "DuoVox'u takip edin",
-  "use.video.title": "Nasıl çalıştığını izleyin"
+  "use.video.title": "Nasıl çalıştığını izleyin",
+  "home.feat.aloud.title": "Çeviriyi Dinleyin",
+  "home.feat.aloud.desc": "Sesli oku'yu açın; DuoVox, Windows'ta yüklü sesleri kullanarak her çeviriyi gelir gelmez sesli okur. Tüm planlarda kullanılabilir.",
+  "home.feat.auto.title": "Hangi dil olduğunu bilmiyor musunuz?",
+  "home.feat.auto.desc": "Otomatik'i seçin; DuoVox, karşı taraf konuşurken hangi dili konuştuğunu algılar ve ardından çevirmeye başlar. Standart ve Profesyonel planlarda ve Pay-As-You-Go saatleriyle kullanılabilir.",
+  "help.q.auto": "Karşı tarafın hangi dili konuştuğunu bilmiyorum",
+  "help.a.auto": "Standart veya Profesyonel planda ya da Pay-As-You-Go saatleriyle, dil listesinin en üstünden karşı taraf için <strong>Otomatik (algıla)</strong>'yı seçin. DuoVox, konuşurken dili algılar. Algılayamazsa sizden seçmenizi ister. <strong>Tek dil konuşuluyor</strong> ile veya <strong>Sistem + Mikrofon</strong> bilgisayarınızın sesini ve mikrofonunuzu ayrı ayrı altyazıladığında Otomatik sunulmaz.",
+  "help.q.aloud": "DuoVox çeviriyi sesli okuyabilir mi?",
+  "help.a.aloud": "Evet, tüm planlarda. Menüyü açın, ardından <strong>Tema ve stil</strong>'i seçin ve <strong>Sesli oku</strong> altında bir seçenek belirleyin. DuoVox, Windows'ta yüklü sesleri kullanır; bir ses eksikse <strong>Windows Ayarları &gt; Saat ve dil &gt; Konuşma</strong> bölümünden ekleyin.",
+  "inperson.why.auto": "<strong>Dillerini bilmeniz gerekmez.</strong> Karşı taraf için Otomatik'i seçin; DuoVox, onlar konuşurken dili algılar. Standart ve Profesyonel planlarda ve Pay-As-You-Go saatleriyle kullanılabilir.",
+  "inperson.why.aloud": "<strong>Onlar da duyabilir.</strong> DuoVox her çeviriyi sesli okuyabilir. Konuşurken dinlemeyi durdurur, bu yüzden devam etmeden önce bitirmesini bekleyin.",
+  "learn.why.aloud": "<strong>Kulağa nasıl geldiğini duyun.</strong> Bir satırın yanındaki hoparlör düğmesine basın; Windows'ta o dil için bir ses varsa DuoVox onu sesli okur."
 }

@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "Apprenez une langue avec des sous-titres en direct et la traduction - DuoVox",
   "meta.language-learning.desc": "Suivez des films, des podcasts, des leçons et des appels dans la langue que vous apprenez, avec la traduction côte à côte sur votre PC Windows. Mode hors ligne gratuit.",
   "footer.follow": "Suivez DuoVox",
-  "use.video.title": "Regardez comment ça marche"
+  "use.video.title": "Regardez comment ça marche",
+  "home.feat.aloud.title": "Écoutez la traduction",
+  "home.feat.aloud.desc": "Activez Lecture à voix haute et DuoVox lit chaque traduction à voix haute dès qu’elle arrive, en utilisant les voix installées dans Windows. Disponible avec tous les forfaits.",
+  "home.feat.auto.title": "Vous ne savez pas quelle langue ?",
+  "home.feat.auto.desc": "Choisissez Auto et DuoVox identifie la langue de l’autre personne pendant qu’elle parle, puis commence à traduire. Disponible avec les forfaits Standard et Professionnel et les heures Pay-As-You-Go.",
+  "help.q.auto": "Je ne sais pas quelle langue parle l’autre personne",
+  "help.a.auto": "Avec les forfaits Standard ou Professionnel, ou des heures Pay-As-You-Go, choisissez <strong>Auto (détecter)</strong> en haut de la liste des langues pour l’autre personne. DuoVox détecte la langue pendant qu’elle parle. S’il n’y arrive pas, il vous demande de choisir. Auto n’est pas proposé avec <strong>Une seule langue parlée</strong>, ni quand <strong>Système + micro</strong> sous-titre séparément le son de votre PC et votre microphone.",
+  "help.q.aloud": "DuoVox peut-il lire la traduction à voix haute ?",
+  "help.a.aloud": "Oui, avec tous les forfaits. Ouvrez le menu, puis <strong>Apparence</strong>, et choisissez une option sous <strong>Lecture à voix haute</strong>. DuoVox utilise les voix installées dans Windows ; s’il en manque une, ajoutez-la dans <strong>Paramètres Windows &gt; Heure et langue &gt; Voix</strong>.",
+  "inperson.why.auto": "<strong>Vous n’avez pas besoin de connaître sa langue.</strong> Choisissez Auto pour l’autre personne, et DuoVox détecte la langue pendant qu’elle parle. Disponible avec les forfaits Standard et Professionnel et les heures Pay-As-You-Go.",
+  "inperson.why.aloud": "<strong>Cette personne peut l’entendre aussi.</strong> DuoVox peut lire chaque traduction à voix haute. Il arrête d’écouter pendant qu’il parle, alors attendez qu’il ait fini avant de continuer.",
+  "learn.why.aloud": "<strong>Écoutez comment cela sonne.</strong> Appuyez sur le bouton haut-parleur à côté d’une ligne et DuoVox la lit à voix haute, si Windows dispose d’une voix pour cette langue."
 }

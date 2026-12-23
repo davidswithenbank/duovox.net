@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "Ucz się języka z napisami na żywo i tłumaczeniem - DuoVox",
   "meta.language-learning.desc": "Śledź filmy, podcasty, lekcje i rozmowy w języku, którego się uczysz, z tłumaczeniem obok siebie na Twoim komputerze z Windows. Bezpłatny tryb offline.",
   "footer.follow": "Obserwuj DuoVox",
-  "use.video.title": "Zobacz, jak to działa"
+  "use.video.title": "Zobacz, jak to działa",
+  "home.feat.aloud.title": "Usłysz tłumaczenie",
+  "home.feat.aloud.desc": "Włącz Czytanie na głos, a DuoVox będzie odczytywać każde tłumaczenie, gdy tylko się pojawi, używając głosów zainstalowanych w Windows. Dostępne w każdym planie.",
+  "home.feat.auto.title": "Nie wiesz, który to język?",
+  "home.feat.auto.desc": "Wybierz Auto, a DuoVox rozpozna język drugiej osoby, gdy zacznie mówić, a następnie rozpocznie tłumaczenie. Dostępne w planach Standardowy i Profesjonalny oraz w godzinach Pay-As-You-Go.",
+  "help.q.auto": "Nie wiem, jakim językiem mówi druga osoba",
+  "help.a.auto": "W planie Standardowy lub Profesjonalny albo w godzinach Pay-As-You-Go wybierz <strong>Auto (wykryj)</strong> u góry listy języków po stronie tej osoby. DuoVox wykryje język, gdy ta osoba zacznie mówić. Jeśli nie będzie w stanie, poprosi Cię o wybór. Auto nie jest dostępne przy opcji <strong>Mówiony jeden język</strong> ani wtedy, gdy <strong>System + mikrofon</strong> tworzy napisy osobno dla dźwięku z komputera i mikrofonu.",
+  "help.q.aloud": "Czy DuoVox może odczytać tłumaczenie na głos?",
+  "help.a.aloud": "Tak, w każdym planie. Otwórz menu, następnie <strong>Wygląd</strong>, i wybierz opcję w sekcji <strong>Czytanie na głos</strong>. DuoVox używa głosów zainstalowanych w Windows; jeśli któregoś brakuje, dodaj go w <strong>Ustawienia systemu Windows &gt; Czas i język &gt; Mowa</strong>.",
+  "inperson.why.auto": "<strong>Nie musisz znać jego języka.</strong> Wybierz Auto dla drugiej osoby, a DuoVox wykryje język, gdy zacznie mówić. Dostępne w planach Standardowy i Profesjonalny oraz w godzinach Pay-As-You-Go.",
+  "inperson.why.aloud": "<strong>Ta osoba też może to usłyszeć.</strong> DuoVox może odczytywać każde tłumaczenie na głos. Przestaje nasłuchiwać, gdy mówi, więc poczekaj, aż skończy, zanim będziesz kontynuować.",
+  "learn.why.aloud": "<strong>Usłysz, jak to brzmi.</strong> Naciśnij przycisk głośnika obok wiersza, a DuoVox odczyta go na głos, jeśli Windows ma głos dla tego języka."
 }

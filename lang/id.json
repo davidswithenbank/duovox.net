@@ -1678,5 +1678,16 @@
   "lcalt.lc.f1": "Free dan terpasang di Windows.",
   "meta.language-learning.desc": "Ikuti film, podcast, pelajaran, dan panggilan dalam bahasa yang sedang Anda pelajari, dengan terjemahan berdampingan di PC Windows Anda. Mode offline Free.",
   "footer.follow": "Ikuti DuoVox",
-  "use.video.title": "Lihat cara kerjanya"
+  "use.video.title": "Lihat cara kerjanya",
+  "home.feat.aloud.title": "Dengar Terjemahannya",
+  "home.feat.aloud.desc": "Aktifkan Bacakan dan DuoVox akan mengucapkan setiap terjemahan saat muncul, menggunakan suara yang terpasang di Windows. Tersedia di semua paket.",
+  "home.feat.auto.title": "Tidak yakin bahasa apa?",
+  "home.feat.auto.desc": "Pilih Otomatis dan DuoVox akan mengenali bahasa lawan bicara saat mereka berbicara, lalu mulai menerjemahkan. Tersedia dengan Standard, Professional, dan jam Pay-As-You-Go.",
+  "help.q.auto": "Saya tidak tahu bahasa apa yang digunakan orang lain",
+  "help.a.auto": "Dengan Standard, Professional, atau jam Pay-As-You-Go, pilih <strong>Otomatis (deteksi)</strong> di bagian atas daftar bahasa untuk sisi mereka. DuoVox mendeteksi bahasanya saat mereka berbicara. Jika tidak bisa, DuoVox akan meminta Anda memilih. Otomatis tidak tersedia dengan <strong>Satu bahasa yang diucapkan</strong>, atau saat <strong>Sistem + Mik</strong> memberi takarir untuk suara PC Anda dan mikrofon Anda secara terpisah.",
+  "help.q.aloud": "Bisakah DuoVox membacakan terjemahannya?",
+  "help.a.aloud": "Ya, di semua paket. Buka menu, lalu <strong>Penampilan</strong>, dan pilih opsi di bawah <strong>Bacakan</strong>. DuoVox menggunakan suara yang terpasang di Windows; jika ada yang belum tersedia, tambahkan di <strong>Pengaturan Windows &gt; Waktu &amp; bahasa &gt; Ucapan</strong>.",
+  "inperson.why.auto": "<strong>Anda tidak perlu tahu bahasanya.</strong> Pilih Otomatis untuk lawan bicara, dan DuoVox mendeteksi bahasanya saat mereka berbicara. Tersedia dengan Standard, Professional, dan jam Pay-As-You-Go.",
+  "inperson.why.aloud": "<strong>Mereka juga bisa mendengarnya.</strong> DuoVox dapat membacakan setiap terjemahan. DuoVox berhenti mendengarkan saat berbicara, jadi tunggu sampai selesai sebelum Anda melanjutkan.",
+  "learn.why.aloud": "<strong>Dengarkan bunyinya.</strong> Tekan tombol speaker di samping sebuah baris dan DuoVox akan membacakannya, jika Windows memiliki suara untuk bahasa tersebut."
 }

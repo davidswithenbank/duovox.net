@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "通过实时字幕和翻译学习语言 - DuoVox",
   "meta.language-learning.desc": "在你的 Windows PC 上并排查看译文，帮助你跟上你正在学习的语言中的电影、播客、课程和通话。免费离线模式。",
   "footer.follow": "关注 DuoVox",
-  "use.video.title": "看看如何使用"
+  "use.video.title": "看看如何使用",
+  "home.feat.aloud.title": "听译文",
+  "home.feat.aloud.desc": "开启朗读后，DuoVox 会在每条翻译出现时朗读出来，使用 Windows 中已安装的语音。所有方案均可使用。",
+  "home.feat.auto.title": "不确定是哪种语言？",
+  "home.feat.auto.desc": "选择自动，DuoVox 会在对方说话时识别其语言，然后开始翻译。适用于标准版、专业版和 Pay-As-You-Go 时长。",
+  "help.q.auto": "我不知道对方说的是哪种语言",
+  "help.a.auto": "在标准版、专业版或 Pay-As-You-Go 时长下，在对方一侧的语言列表顶部选择 <strong>自动（检测）</strong>。DuoVox 会在对方说话时检测语言。如果无法检测，它会请你手动选择。使用 <strong>单一语言发言</strong> 时不提供自动；当 <strong>系统 + 麦克风</strong> 分别为你电脑的声音和麦克风添加字幕时，也不提供自动。",
+  "help.q.aloud": "DuoVox 可以把翻译朗读出来吗？",
+  "help.a.aloud": "可以，所有方案都支持。打开菜单，然后进入 <strong>外观</strong>，并在 <strong>朗读</strong> 下选择一个选项。DuoVox 使用 Windows 中已安装的语音；如果缺少某种语音，请在 <strong>Windows 设置 &gt; 时间和语言 &gt; 语音</strong> 中添加。",
+  "inperson.why.auto": "<strong>你不需要知道对方说的是哪种语言。</strong> 为对方选择自动，DuoVox 会在对方说话时检测语言。适用于标准版、专业版和 Pay-As-You-Go 时长。",
+  "inperson.why.aloud": "<strong>对方也能听到。</strong> DuoVox 可以把每条翻译朗读出来。它在朗读时会停止监听，所以请等它读完后再继续。",
+  "learn.why.aloud": "<strong>听听它的发音。</strong> 点击某一行旁边的扬声器按钮，如果 Windows 有该语言的语音，DuoVox 就会把它朗读出来。"
 }

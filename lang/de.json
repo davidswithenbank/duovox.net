@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "Eine Sprache mit Live-Untertiteln und Übersetzung lernen - DuoVox",
   "meta.language-learning.desc": "Verfolgen Sie Filme, Podcasts, Unterricht und Anrufe in der Sprache, die Sie lernen, mit der Übersetzung nebeneinander auf Ihrem Windows-PC. Kostenloser Offline-Modus.",
   "footer.follow": "DuoVox folgen",
-  "use.video.title": "Sehen Sie, wie es funktioniert"
+  "use.video.title": "Sehen Sie, wie es funktioniert",
+  "home.feat.aloud.title": "Übersetzung anhören",
+  "home.feat.aloud.desc": "Aktivieren Sie Vorlesen, und DuoVox spricht jede Übersetzung aus, sobald sie eintrifft, mit den in Windows installierten Stimmen. In jedem Tarif verfügbar.",
+  "home.feat.auto.title": "Nicht sicher, welche Sprache?",
+  "home.feat.auto.desc": "Wählen Sie Auto, und DuoVox erkennt die Sprache der anderen Person, während sie spricht, und beginnt dann mit der Übersetzung. Verfügbar mit Standard, Professional und Pay-As-You-Go-Stunden.",
+  "help.q.auto": "Ich weiß nicht, welche Sprache die andere Person spricht",
+  "help.a.auto": "Mit Standard, Professional oder Pay-As-You-Go-Stunden wählen Sie oben in der Sprachliste für die andere Person <strong>Auto (erkennen)</strong>. DuoVox erkennt die Sprache, während sie spricht. Wenn das nicht gelingt, werden Sie aufgefordert, eine Sprache auszuwählen. Auto wird nicht mit <strong>Eine gesprochene Sprache</strong> angeboten oder wenn <strong>System + Mikro</strong> den Ton Ihres PCs und Ihr Mikrofon getrennt untertitelt.",
+  "help.q.aloud": "Kann DuoVox die Übersetzung vorlesen?",
+  "help.a.aloud": "Ja, in jedem Tarif. Öffnen Sie das Menü, dann <strong>Darstellung</strong>, und wählen Sie eine Option unter <strong>Vorlesen</strong>. DuoVox verwendet die in Windows installierten Stimmen; falls eine fehlt, fügen Sie sie unter <strong>Windows-Einstellungen &gt; Zeit und Sprache &gt; Spracherkennung</strong> hinzu.",
+  "inperson.why.auto": "<strong>Sie müssen ihre Sprache nicht kennen.</strong> Wählen Sie Auto für die andere Person, und DuoVox erkennt die Sprache, während sie spricht. Verfügbar mit Standard, Professional und Pay-As-You-Go-Stunden.",
+  "inperson.why.aloud": "<strong>Sie können es auch hören.</strong> DuoVox kann jede Übersetzung vorlesen. Während es spricht, hört es nicht zu. Warten Sie also, bis es fertig ist, bevor Sie fortfahren.",
+  "learn.why.aloud": "<strong>Hören Sie, wie es klingt.</strong> Drücken Sie die Lautsprechertaste neben einer Zeile, und DuoVox liest sie vor, wenn Windows eine Stimme für diese Sprache hat."
 }

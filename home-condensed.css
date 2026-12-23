@@ -146,6 +146,7 @@
 .home-c .price-features li { padding: .14rem 0; font-size: .83rem; line-height: 1.35; }
 .home-c .price-actions .btn { padding-top: .55rem; padding-bottom: .55rem; }
 .home-c .features-grid { gap: .8rem; }
+@media (min-width: 1000px) { .home-c .features-grid { grid-template-columns: repeat(4, 1fr); } }
 .home-c .feature-card { padding: .95rem 1.1rem; }
 .home-c .feature-card h3 { font-size: 1rem; }
 .home-c .feature-card p { font-size: .86rem; line-height: 1.45; }

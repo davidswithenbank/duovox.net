@@ -1678,5 +1678,16 @@
   "lcalt.lc.f1": "Free และมีอยู่ใน Windows แล้ว",
   "meta.language-learning.desc": "ติดตามภาพยนตร์ พอดแคสต์ บทเรียน และการโทรในภาษาที่คุณกำลังเรียนรู้ พร้อมคำแปลแบบวางเคียงกันบนพีซี Windows ของคุณ โหมดออฟไลน์ Free",
   "footer.follow": "ติดตาม DuoVox",
-  "use.video.title": "ดูวิธีการทำงาน"
+  "use.video.title": "ดูวิธีการทำงาน",
+  "home.feat.aloud.title": "ฟังคำแปล",
+  "home.feat.aloud.desc": "เปิด Read aloud แล้ว DuoVox จะพูดคำแปลแต่ละข้อความทันทีที่แปลเสร็จ โดยใช้เสียงที่ติดตั้งไว้ใน Windows ใช้ได้กับทุกแพลน",
+  "home.feat.auto.title": "ไม่แน่ใจว่าเป็นภาษาอะไร?",
+  "home.feat.auto.desc": "เลือก Auto แล้ว DuoVox จะตรวจหาภาษาของอีกฝ่ายขณะที่เขาพูด จากนั้นจึงเริ่มแปล ใช้ได้กับแพลน Standard, Professional และชั่วโมง Pay-As-You-Go",
+  "help.q.auto": "ฉันไม่รู้ว่าอีกฝ่ายพูดภาษาอะไร",
+  "help.a.auto": "เมื่อใช้แพลน Standard, Professional หรือชั่วโมง Pay-As-You-Go ให้เลือก <strong>Auto (detect)</strong> ที่ด้านบนของรายการภาษาสำหรับฝั่งของอีกฝ่าย DuoVox จะตรวจหาภาษาขณะที่เขาพูด หากตรวจหาไม่ได้ ระบบจะให้คุณเลือกภาษา Auto จะไม่มีให้ใช้กับ <strong>One language spoken</strong> หรือเมื่อ <strong>System + Mic</strong> แสดงคำบรรยายเสียงจากพีซีของคุณและไมโครโฟนแยกกัน",
+  "help.q.aloud": "DuoVox อ่านคำแปลออกเสียงได้ไหม?",
+  "help.a.aloud": "ได้ ใช้ได้กับทุกแพลน เปิดเมนู แล้วไปที่ <strong>Appearance</strong> จากนั้นเลือกตัวเลือกใต้ <strong>Read aloud</strong> DuoVox ใช้เสียงที่ติดตั้งไว้ใน Windows; ถ้ายังไม่มี ให้เพิ่มได้ที่ <strong>การตั้งค่า Windows &gt; เวลาและภาษา &gt; เสียงพูด</strong>",
+  "inperson.why.auto": "<strong>คุณไม่จำเป็นต้องรู้ภาษาของอีกฝ่าย</strong> เลือก Auto สำหรับอีกฝ่าย แล้ว DuoVox จะตรวจหาภาษาขณะที่เขาพูด ใช้ได้กับแพลน Standard, Professional และชั่วโมง Pay-As-You-Go",
+  "inperson.why.aloud": "<strong>อีกฝ่ายก็ได้ยินด้วย</strong> DuoVox สามารถอ่านคำแปลแต่ละข้อความออกเสียงได้ โดยจะหยุดฟังขณะพูด ดังนั้นรอให้พูดจบก่อนแล้วค่อยพูดต่อ",
+  "learn.why.aloud": "<strong>ฟังว่าออกเสียงอย่างไร</strong> กดปุ่มลำโพงข้างบรรทัด แล้ว DuoVox จะอ่านออกเสียงให้ หาก Windows มีเสียงสำหรับภาษานั้น"
 }

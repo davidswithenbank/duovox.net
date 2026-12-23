@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "Impara una lingua con sottotitoli in tempo reale e traduzione - DuoVox",
   "meta.language-learning.desc": "Segui film, podcast, lezioni e chiamate nella lingua che stai imparando, con la traduzione affiancata sul tuo PC Windows. Modalità offline gratuita.",
   "footer.follow": "Segui DuoVox",
-  "use.video.title": "Guarda come funziona"
+  "use.video.title": "Guarda come funziona",
+  "home.feat.aloud.title": "Ascolta la traduzione",
+  "home.feat.aloud.desc": "Attiva Lettura ad alta voce e DuoVox pronuncia ogni traduzione appena arriva, usando le voci installate in Windows. Disponibile con ogni piano.",
+  "home.feat.auto.title": "Non sai quale lingua?",
+  "home.feat.auto.desc": "Scegli Auto e DuoVox rileva la lingua dell'altra persona mentre parla, poi inizia a tradurre. Disponibile con Standard, Professional e ore Pay-As-You-Go.",
+  "help.q.auto": "Non so quale lingua parla l'altra persona",
+  "help.a.auto": "Con Standard, Professional o ore Pay-As-You-Go, scegli <strong>Auto (rileva)</strong> in cima all'elenco delle lingue per l'altra persona. DuoVox rileva la lingua mentre parla. Se non ci riesce, ti chiede di sceglierla. Auto non è disponibile con <strong>Una lingua parlata</strong>, né quando <strong>Sistema + micro</strong> sottotitola separatamente l'audio del PC e il microfono.",
+  "help.q.aloud": "DuoVox può leggere la traduzione ad alta voce?",
+  "help.a.aloud": "Sì, con ogni piano. Apri il menu, poi <strong>Aspetto</strong>, e scegli un'opzione in <strong>Lettura ad alta voce</strong>. DuoVox usa le voci installate in Windows; se ne manca una, aggiungila in <strong>Impostazioni di Windows &gt; Data/ora e lingua &gt; Voce</strong>.",
+  "inperson.why.auto": "<strong>Non serve conoscere la sua lingua.</strong> Scegli Auto per l'altra persona e DuoVox rileva la lingua mentre parla. Disponibile con Standard, Professional e ore Pay-As-You-Go.",
+  "inperson.why.aloud": "<strong>Possono sentirla anche loro.</strong> DuoVox può leggere ogni traduzione ad alta voce. Smette di ascoltare mentre parla, quindi aspetta che finisca prima di continuare.",
+  "learn.why.aloud": "<strong>Ascolta come suona.</strong> Premi il pulsante dell'altoparlante accanto a una riga e DuoVox la legge ad alta voce, se Windows ha una voce per quella lingua."
 }

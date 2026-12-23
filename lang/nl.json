@@ -1678,5 +1678,16 @@
   "meta.language-learning.title": "Leer een taal met live ondertiteling en vertaling - DuoVox",
   "meta.language-learning.desc": "Volg films, podcasts, lessen en gesprekken in de taal die je leert, met de vertaling ernaast op je Windows-pc. Gratis offline modus.",
   "footer.follow": "Volg DuoVox",
-  "use.video.title": "Bekijk hoe het werkt"
+  "use.video.title": "Bekijk hoe het werkt",
+  "home.feat.aloud.title": "Hoor de vertaling",
+  "home.feat.aloud.desc": "Schakel Voorlezen in en DuoVox spreekt elke vertaling uit zodra die binnenkomt, met de stemmen die in Windows zijn geïnstalleerd. Beschikbaar in elk abonnement.",
+  "home.feat.auto.title": "Weet u niet zeker welke taal?",
+  "home.feat.auto.desc": "Kies Auto en DuoVox bepaalt welke taal de andere persoon spreekt terwijl die praat, en begint dan met vertalen. Beschikbaar met Standard, Professional en Pay-As-You-Go-uren.",
+  "help.q.auto": "Ik weet niet welke taal de andere persoon spreekt",
+  "help.a.auto": "Met Standard, Professional of Pay-As-You-Go-uren kiest u bovenaan de talenlijst voor de andere kant <strong>Auto (detecteren)</strong>. DuoVox detecteert de taal terwijl die persoon spreekt. Als dat niet lukt, vraagt DuoVox u om te kiezen. Auto wordt niet aangeboden bij <strong>Eén gesproken taal</strong> of wanneer <strong>Systeem + microfoon</strong> het geluid van uw pc en uw microfoon afzonderlijk ondertitelt.",
+  "help.q.aloud": "Kan DuoVox de vertaling voorlezen?",
+  "help.a.aloud": "Ja, in elk abonnement. Open het menu, daarna <strong>Uiterlijk</strong>, en kies een optie onder <strong>Voorlezen</strong>. DuoVox gebruikt de stemmen die in Windows zijn geïnstalleerd; als er een ontbreekt, voegt u die toe in <strong>Windows-instellingen &gt; Tijd en taal &gt; Spraak</strong>.",
+  "inperson.why.auto": "<strong>U hoeft hun taal niet te kennen.</strong> Kies Auto voor de andere persoon en DuoVox detecteert de taal terwijl die spreekt. Beschikbaar met Standard, Professional en Pay-As-You-Go-uren.",
+  "inperson.why.aloud": "<strong>Zij kunnen het ook horen.</strong> DuoVox kan elke vertaling voorlezen. Tijdens het spreken stopt het met luisteren, dus wacht tot het klaar is voordat u verdergaat.",
+  "learn.why.aloud": "<strong>Hoor hoe het klinkt.</strong> Druk op de luidsprekerknop naast een regel en DuoVox leest die hardop voor, als Windows een stem voor die taal heeft."
 }

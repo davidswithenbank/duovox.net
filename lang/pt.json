@@ -1678,5 +1678,16 @@
   "meta.language-learning.desc": "Acompanhe filmes, podcasts, aulas e chamadas na língua que está a aprender, com a tradução lado a lado no seu PC Windows. Modo offline grátis.",
   "slack.faq.q2": "Também pode legendar as pessoas que estão na sala comigo?",
   "footer.follow": "Siga o DuoVox",
-  "use.video.title": "Veja como funciona"
+  "use.video.title": "Veja como funciona",
+  "home.feat.aloud.title": "Ouça a tradução",
+  "home.feat.aloud.desc": "Ative Ler em voz alta e o DuoVox diz cada tradução em voz alta à medida que chega, usando as vozes instaladas no Windows. Disponível em todos os planos.",
+  "home.feat.auto.title": "Não tem a certeza de qual é o idioma?",
+  "home.feat.auto.desc": "Escolha Auto e o DuoVox identifica o idioma da outra pessoa enquanto ela fala e depois começa a traduzir. Disponível com os planos Standard e Profissional e com horas Pay-As-You-Go.",
+  "help.q.auto": "Não sei que idioma a outra pessoa fala",
+  "help.a.auto": "Com os planos Standard ou Profissional, ou com horas Pay-As-You-Go, escolha <strong>Auto (detetar)</strong> no topo da lista de idiomas para o lado da outra pessoa. O DuoVox deteta o idioma enquanto ela fala. Se não conseguir, pede-lhe que escolha. O Auto não é disponibilizado com <strong>Um idioma falado</strong>, nem quando <strong>Sistema + micro</strong> legenda separadamente o som do seu PC e o seu microfone.",
+  "help.q.aloud": "O DuoVox consegue ler a tradução em voz alta?",
+  "help.a.aloud": "Sim, em todos os planos. Abra o menu, depois <strong>Aspeto</strong>, e escolha uma opção em <strong>Ler em voz alta</strong>. O DuoVox usa as vozes instaladas no Windows; se faltar alguma, adicione-a em <strong>Definições do Windows &gt; Hora e idioma &gt; Fala</strong>.",
+  "inperson.why.auto": "<strong>Não precisa de saber o idioma da outra pessoa.</strong> Escolha Auto para a outra pessoa, e o DuoVox deteta o idioma enquanto ela fala. Disponível com os planos Standard e Profissional e com horas Pay-As-You-Go.",
+  "inperson.why.aloud": "<strong>A outra pessoa também o pode ouvir.</strong> O DuoVox pode ler cada tradução em voz alta. Para de ouvir enquanto fala, por isso espere que termine antes de continuar.",
+  "learn.why.aloud": "<strong>Ouça como soa.</strong> Prima o botão do altifalante ao lado de uma linha e o DuoVox lê-a em voz alta, se o Windows tiver uma voz para esse idioma."
 }
