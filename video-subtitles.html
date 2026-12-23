@@ -157,7 +157,8 @@
 <script src="i18n.js"></script>
 <script src="prices.js?v=3"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6da9362d8d7f49fc913578849ffbc7bb"}'></script><!-- End Cloudflare Web Analytics -->
-<script>(function(){var f=document.querySelector('.video-frame');if(!f)return;f.querySelector('.video-play').addEventListener('click',function(){var p=document.createElement('iframe');p.src='https://www.youtube-nocookie.com/embed/'+f.getAttribute('data-video')+'?autoplay=1&rel=0';p.title=document.getElementById('howto').textContent;p.allow='autoplay; encrypted-media; picture-in-picture';p.allowFullscreen=true;f.innerHTML='';f.appendChild(p);});})();</script>
+<script>(function(){var f=document.querySelector('.video-frame');if(!f)return;f.querySelector('.video-play').addEventListener('click',function(){var p=document.createElement('iframe');p.src='https://www.youtube-nocookie.com/embed/'+f.getAttribute('data-video')+'?autoplay=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);p.title=document.getElementById('howto').textContent;p.allow='autoplay; encrypted-media; picture-in-picture';p.allowFullscreen=true;f.innerHTML='';f.appendChild(p);});})();</script>
 <script src="/store-click.js" defer></script>
+<script src="/yt-captions.js" defer></script>
 </body>
 </html>

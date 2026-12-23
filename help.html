@@ -277,7 +277,7 @@
     if (frame) {
         frame.querySelector('.video-play').addEventListener('click', function () {
             var player = document.createElement('iframe');
-            player.src = 'https://www.youtube-nocookie.com/embed/' + frame.getAttribute('data-video') + '?autoplay=1&rel=0';
+            player.src = 'https://www.youtube-nocookie.com/embed/' + frame.getAttribute('data-video') + '?autoplay=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
             player.title = document.getElementById('start').textContent;
             player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
             player.allowFullscreen = true;
@@ -300,5 +300,6 @@
 </script>
 <script src="i18n.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6da9362d8d7f49fc913578849ffbc7bb"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/yt-captions.js" defer></script>
 </body>
 </html>

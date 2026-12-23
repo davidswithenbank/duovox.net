@@ -272,7 +272,7 @@
         document.querySelectorAll('.video-frame').forEach(function (frame) {
         frame.querySelector('.video-play').addEventListener('click', function () {
             var player = document.createElement('iframe');
-            player.src = 'https://www.youtube-nocookie.com/embed/' + frame.getAttribute('data-video') + '?autoplay=1&rel=0';
+            player.src = 'https://www.youtube-nocookie.com/embed/' + frame.getAttribute('data-video') + '?autoplay=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
             player.title = document.getElementById('demo-title').textContent;
             player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
             player.allowFullscreen = true;
@@ -1130,6 +1130,7 @@
 <!-- Paddle Retain (payment recovery, 17 Nov 2026): Paddle.js, then api.duovox.net initialises it with the client-side token. -->
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 <script src="https://api.duovox.net/pay/retain.js"></script>
+<script src="/yt-captions.js" defer></script>
 </body>
 </html>
 <!-- force rebuild -->
