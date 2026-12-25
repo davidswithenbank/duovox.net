@@ -32,6 +32,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sitei18n as S  # noqa: E402
 
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙", "0123456789" * 4)
+# The one place that picks the AI model for every website translation script (25 Dec 2026: Terra beat gpt-5.4 in a blind
+# test of 440 lines in 10 languages, at about a third of the price; _claude_tools/translate_model_ab/). No temperature: it may refuse one.
+MODEL = {"model": "gpt-6.1-terra", "reasoning_effort": "low"}
 NAMES = ["DuoVox", "Microsoft Store", "Windows", "Google Play"]
 # Keys where an English plan word is NOT the plan ("Standard Mode" = the non-private mode on security.html).
 NOT_PLAN = {"sec.standard.title": {"Standard"},
@@ -109,7 +112,7 @@ def meaning(items, lang_name, key):
               "Ignore style preferences. Items:\n" % lang_name)
     prompt += json.dumps([{"id": i, "en": e, "tr": t} for i, e, t in items], ensure_ascii=False)
     prompt += "\nThe keys of your JSON reply must be exactly these ids: %s" % json.dumps([i for i, _, _ in items])
-    out = post({"model": "gpt-5.4", "messages": [{"role": "user", "content": prompt}],
+    out = post({**MODEL, "messages": [{"role": "user", "content": prompt}],
                 "response_format": {"type": "json_object"}}, key)
     return json.loads(out)
 

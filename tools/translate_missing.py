@@ -92,7 +92,7 @@ def main():
                 items = [{"id": k, "html": src[k][1],
                           "en": src[k][0].strip() if src[k][1] else S.norm(re.sub(r"<[^>]+>", "", src[k][0])),
                           **({"previous_problem": feedback[k]} if k in feedback else {})} for k in batch]
-                out = json.loads(C.post({"model": "gpt-5.4", "messages": [{"role": "user", "content": prompt(name, plans, items)}],
+                out = json.loads(C.post({**C.MODEL, "messages": [{"role": "user", "content": prompt(name, plans, items)}],
                                          "response_format": {"type": "json_object"}}, key))
                 for k in batch:
                     tr = out.get(k)
