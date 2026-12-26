@@ -1686,7 +1686,7 @@
   "help.q.auto": "我不知道对方说的是哪种语言",
   "help.a.auto": "在标准版、专业版或 Pay-As-You-Go 时长下，在对方一侧的语言列表顶部选择 <strong>自动（检测）</strong>。DuoVox 会在对方说话时检测语言。如果无法检测，它会请你手动选择。使用 <strong>单一语言发言</strong> 时不提供自动；当 <strong>系统 + 麦克风</strong> 分别为你电脑的声音和麦克风添加字幕时，也不提供自动。",
   "help.q.aloud": "DuoVox 可以把翻译朗读出来吗？",
-  "help.a.aloud": "可以，所有方案都支持。打开菜单，然后进入 <strong>外观</strong>，并在 <strong>朗读</strong> 下选择一个选项。DuoVox 使用 Windows 中已安装的语音；如果缺少某种语音，请在 <strong>Windows 设置 &gt; 时间和语言 &gt; 语音</strong> 中添加。",
+  "help.a.aloud": "可以，所有方案都支持。点按字幕框顶部的扬声器按钮，然后选择“文字出现时自动朗读”或“仅在我点按某行时”。如果您只想听某一行中的一部分，请用鼠标选中这些文字，然后点按“朗读所选文字”。DuoVox 使用 Windows 中已安装的语音。Windows 并非为每种语言都提供语音，而且有些电脑无法添加更多语音；如果缺少语音，DuoVox 会告知您。",
   "inperson.why.auto": "<strong>你不需要知道对方说的是哪种语言。</strong> 为对方选择自动，DuoVox 会在对方说话时检测语言。适用于标准版、专业版和 Pay-As-You-Go 时长。",
   "inperson.why.aloud": "<strong>对方也能听到。</strong> DuoVox 可以把每条翻译朗读出来。它在朗读时会停止监听，所以请等它读完后再继续。",
   "learn.why.aloud": "<strong>听听它的发音。</strong> 点击某一行旁边的扬声器按钮，如果 Windows 有该语言的语音，DuoVox 就会把它朗读出来。"
