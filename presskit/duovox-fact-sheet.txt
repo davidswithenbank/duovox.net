@@ -16,7 +16,7 @@ Key facts
 - Languages: 67 languages in total; speech recognised in 64 languages on Standard and Professional and 31 offline on Free; app interface in 23 languages.
 - Plans: Free, Standard, Professional, and Pay-As-You-Go hours that never expire.
   Current prices: https://duovox.net/press.html (prices change; please check there rather than this file).
-- Privacy: Free runs fully on the device once a new computer's offline files are set up (its first sessions run online, for up to 30 minutes in total). On every plan, audio, transcripts and translations are not stored on DuoVox's own servers unless you send them to us in a support report.
+- Privacy: Free runs fully on the device once a new computer's offline files are set up (its first sessions run online for a limited time). On every plan, audio, transcripts and translations are not stored on DuoVox's own servers unless you send them to us in a support report.
 - Website: https://duovox.net
 - Video: https://www.youtube.com/watch?v=yXY5IpzYFUU
 - Video tutorials: https://www.youtube.com/playlist?list=PLBsH7wbVquRE
