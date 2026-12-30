@@ -1683,10 +1683,10 @@
   "home.feat.aloud.desc": "開啟朗讀後，DuoVox 會在每則翻譯出現時使用 Windows 已安裝的語音將其朗讀出來。所有方案均可使用。",
   "home.feat.auto.title": "不確定是哪種語言？",
   "home.feat.auto.desc": "選擇自動，DuoVox 會在對方說話時辨識其語言，然後開始翻譯。適用於 Standard、Professional 和 Pay-As-You-Go 時數。",
-  "help.q.auto": "我不知道對方說的是哪種語言",
-  "help.a.auto": "在 Standard、Professional 或 Pay-As-You-Go 時數中，請在對方那一側的語言清單頂端選擇 <strong>自動（偵測）</strong>。DuoVox 會在對方說話時偵測語言。若無法偵測，它會請你選擇。<strong>只說一種語言</strong>不提供自動功能；當<strong>系統 + 麥克風</strong>分別為你電腦的聲音和麥克風加上字幕時，也無法使用自動。",
+  "help.q.auto": "如果我不知道對方說的是哪種語言，該怎麼辦？",
+  "help.a.auto": "使用 Standard、Professional 或 Pay-As-You-Go 時數時，在任一語言清單的頂端選擇「自動（偵測）」，將另一側設為您熟悉的語言，然後按下「開始」。聽到幾秒鐘的語音後，DuoVox 就會判斷語言並顯示名稱。如果無法判斷，會請您自行選擇。",
   "help.q.aloud": "DuoVox 可以把翻譯朗讀出來嗎？",
-  "help.a.aloud": "可以，所有方案都支援。按一下字幕框頂端的喇叭按鈕，然後選擇「文字出現時自動朗讀」或「僅在我按下某行時」。若只想聽某一行中的一部分，請用滑鼠選取文字，然後按下「朗讀所選文字」。DuoVox 會使用 Windows 中已安裝的語音。Windows 並非每種語言都有語音，且有些 PC 無法再新增更多語音；若缺少語音，DuoVox 會提示您。",
+  "help.a.aloud": "可以，所有方案都支援。按一下字幕框頂端的喇叭按鈕，然後選擇「文字出現時自動朗讀」或「僅在我按下某行時」。若只想聽某一行中的一部分，請用滑鼠選取文字，然後按下「朗讀所選文字」。DuoVox 會使用 Windows 中已安裝的語音。Windows 並非每種語言都有語音，且有些 PC 無法再新增更多語音；若缺少語音，DuoVox 會提示您。使用麥克風時，DuoVox 可能會在朗讀期間停止聆聽，因此請等這段文字讀完後再說話。",
   "inperson.why.auto": "<strong>你不需要知道對方說什麼語言。</strong>為對方選擇自動，DuoVox 會在對方說話時偵測語言。適用於 Standard、Professional 和 Pay-As-You-Go 時數。",
   "inperson.why.aloud": "<strong>對方也能聽見。</strong>DuoVox 可以把每則翻譯朗讀出來。它在朗讀時會停止聆聽，所以請等它說完再繼續。",
   "learn.why.aloud": "<strong>聽聽實際聽起來如何。</strong>按一下某一行旁邊的喇叭按鈕，DuoVox 就會將其朗讀出來，前提是 Windows 有該語言的語音。",
@@ -1768,5 +1768,7 @@
   "terms.v39.s15.p2": "David Arthur Software Ltd，公司編號 14318326",
   "terms.v39.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, 英國",
   "terms.v39.s15.p4": "電子郵件：info@duovox.net",
-  "terms.v39.s15.p5": "若對線上結帳的訂單或付款有疑問，您亦可透過 paddle.net 聯絡 Paddle。"
+  "terms.v39.s15.p5": "若對線上結帳的訂單或付款有疑問，您亦可透過 paddle.net 聯絡 Paddle。",
+  "help.q.practise": "我可以用 DuoVox 練習語言嗎？",
+  "help.a.practise": "可以，所有方案都能使用。開啟選單並選擇「語言練習」。選擇一種語言和一組實用的練習單字與句子，按下「聽朗讀」聆聽，再按下「說說看」重複這段文字。DuoVox 會顯示哪些單字聽不清楚。您的發音會在電腦上進行檢查，您的語音不會傳送到其他地方，也不會儲存，而且「語言練習」不會消耗您的時數。"
 }

@@ -1683,10 +1683,10 @@
   "home.feat.aloud.desc": "Aktivieren Sie Vorlesen, und DuoVox spricht jede Übersetzung aus, sobald sie eintrifft, mit den in Windows installierten Stimmen. In jedem Tarif verfügbar.",
   "home.feat.auto.title": "Nicht sicher, welche Sprache?",
   "home.feat.auto.desc": "Wählen Sie Auto, und DuoVox erkennt die Sprache der anderen Person, während sie spricht, und beginnt dann mit der Übersetzung. Verfügbar mit Standard, Professional und Pay-As-You-Go-Stunden.",
-  "help.q.auto": "Ich weiß nicht, welche Sprache die andere Person spricht",
-  "help.a.auto": "Mit Standard, Professional oder Pay-As-You-Go-Stunden wählen Sie oben in der Sprachliste für die andere Person <strong>Auto (erkennen)</strong>. DuoVox erkennt die Sprache, während sie spricht. Wenn das nicht gelingt, werden Sie aufgefordert, eine Sprache auszuwählen. Auto wird nicht mit <strong>Eine gesprochene Sprache</strong> angeboten oder wenn <strong>System + Mikro</strong> den Ton Ihres PCs und Ihr Mikrofon getrennt untertitelt.",
+  "help.q.auto": "Was mache ich, wenn ich nicht weiß, welche Sprache die andere Person spricht?",
+  "help.a.auto": "Mit Standard, Professional oder Pay-As-You-Go-Stunden wählen Sie oben in einer der beiden Sprachlisten „Auto (erkennen)“. Stellen Sie die andere Seite auf die Sprache ein, die Sie kennen, und drücken Sie „Starten“. DuoVox erkennt die Sprache nach einigen Sekunden Sprechen und zeigt ihren Namen an. Wenn DuoVox sie nicht erkennen kann, werden Sie gebeten, sie auszuwählen.",
   "help.q.aloud": "Kann DuoVox die Übersetzung vorlesen?",
-  "help.a.aloud": "Ja, in jedem Tarif. Drücken Sie oben in einem Untertitelfeld auf die Schaltfläche mit dem Lautsprecher und wählen Sie „Automatisch, sobald Text erscheint“ oder „Nur wenn ich auf eine Zeile drücke“ aus. Um nur einen Teil einer Zeile zu hören, markieren Sie die Wörter mit der Maus und drücken Sie dann „Markierten Text vorlesen“. DuoVox verwendet die in Windows installierten Stimmen. Windows hat nicht für jede Sprache eine Stimme, und auf manchen PCs lassen sich keine weiteren hinzufügen; DuoVox informiert Sie, wenn eine Stimme fehlt.",
+  "help.a.aloud": "Ja, in jedem Tarif. Drücken Sie oben in einem Untertitelfeld auf die Schaltfläche mit dem Lautsprecher und wählen Sie „Automatisch, sobald Text erscheint“ oder „Nur wenn ich auf eine Zeile drücke“ aus. Um nur einen Teil einer Zeile zu hören, markieren Sie die Wörter mit der Maus und drücken Sie dann „Markierten Text vorlesen“. DuoVox verwendet die in Windows installierten Stimmen. Windows hat nicht für jede Sprache eine Stimme, und auf manchen PCs lassen sich keine weiteren hinzufügen; DuoVox informiert Sie, wenn eine Stimme fehlt. Mit einem Mikrofon hört DuoVox beim Vorlesen möglicherweise nicht zu. Warten Sie daher, bis die Zeile zu Ende gelesen wurde, bevor Sie sprechen.",
   "inperson.why.auto": "<strong>Sie müssen ihre Sprache nicht kennen.</strong> Wählen Sie Auto für die andere Person, und DuoVox erkennt die Sprache, während sie spricht. Verfügbar mit Standard, Professional und Pay-As-You-Go-Stunden.",
   "inperson.why.aloud": "<strong>Sie können es auch hören.</strong> DuoVox kann jede Übersetzung vorlesen. Während es spricht, hört es nicht zu. Warten Sie also, bis es fertig ist, bevor Sie fortfahren.",
   "learn.why.aloud": "<strong>Hören Sie, wie es klingt.</strong> Drücken Sie die Lautsprechertaste neben einer Zeile, und DuoVox liest sie vor, wenn Windows eine Stimme für diese Sprache hat.",
@@ -1768,5 +1768,7 @@
   "terms.v39.s15.p2": "David Arthur Software Ltd, Registernummer 14318326",
   "terms.v39.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Vereinigtes Königreich",
   "terms.v39.s15.p4": "E-Mail: info@duovox.net",
-  "terms.v39.s15.p5": "Bei Fragen zu einer Bestellung oder Zahlung über die Online-Bezahlseite können Sie sich auch unter paddle.net an Paddle wenden."
+  "terms.v39.s15.p5": "Bei Fragen zu einer Bestellung oder Zahlung über die Online-Bezahlseite können Sie sich auch unter paddle.net an Paddle wenden.",
+  "help.q.practise": "Kann ich mit DuoVox eine Sprache üben?",
+  "help.a.practise": "Ja, in jedem Tarif. Öffnen Sie das Menü und wählen Sie „Üben“. Wählen Sie eine Sprache und ein Übungspaket mit nützlichen Wörtern und Sätzen. Drücken Sie zum Zuhören auf „Anhören“, dann auf „Sprechen“ und wiederholen Sie die Zeile. DuoVox zeigt an, welche Wörter nicht deutlich waren. Ihre Aussprache wird auf Ihrem PC geprüft. Ihre Stimme wird weder irgendwohin gesendet noch gespeichert, und „Üben“ verbraucht keine Ihrer Stunden."
 }

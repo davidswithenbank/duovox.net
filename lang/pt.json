@@ -1683,10 +1683,10 @@
   "home.feat.aloud.desc": "Ative Ler em voz alta e o DuoVox diz cada tradução em voz alta à medida que chega, usando as vozes instaladas no Windows. Disponível em todos os planos.",
   "home.feat.auto.title": "Não tem a certeza de qual é o idioma?",
   "home.feat.auto.desc": "Escolha Auto e o DuoVox identifica o idioma da outra pessoa enquanto ela fala e depois começa a traduzir. Disponível com os planos Standard e Profissional e com horas Pay-As-You-Go.",
-  "help.q.auto": "Não sei que idioma a outra pessoa fala",
-  "help.a.auto": "Com os planos Standard ou Profissional, ou com horas Pay-As-You-Go, escolha <strong>Auto (detetar)</strong> no topo da lista de idiomas para o lado da outra pessoa. O DuoVox deteta o idioma enquanto ela fala. Se não conseguir, pede-lhe que escolha. O Auto não é disponibilizado com <strong>Um idioma falado</strong>, nem quando <strong>Sistema + micro</strong> legenda separadamente o som do seu PC e o seu microfone.",
+  "help.q.auto": "E se não souber que idioma a outra pessoa fala?",
+  "help.a.auto": "No Standard, no Profissional ou com horas Pay-As-You-Go, escolha «Auto (detetar)» no início de qualquer uma das listas de idiomas, defina o outro lado para o idioma que conhece e prima «Iniciar». O DuoVox identifica o idioma após alguns segundos de fala e mostra o seu nome. Se não o conseguir identificar, pede-lhe que escolha.",
   "help.q.aloud": "O DuoVox consegue ler a tradução em voz alta?",
-  "help.a.aloud": "Sim, em todos os planos. Carregue no botão do altifalante no topo de uma caixa de legendas e escolha “Automaticamente, à medida que o texto chega” ou “Só quando carrego numa linha”. Para ouvir apenas parte de uma linha, selecione as palavras com o rato e depois carregue em “Ler o texto selecionado”. O DuoVox usa as vozes instaladas no Windows. O Windows não tem uma voz para todos os idiomas, e alguns PCs não conseguem adicionar mais; o DuoVox informa-o se faltar uma voz.",
+  "help.a.aloud": "Sim, em todos os planos. Carregue no botão do altifalante no topo de uma caixa de legendas e escolha “Automaticamente, à medida que o texto chega” ou “Só quando carrego numa linha”. Para ouvir apenas parte de uma linha, selecione as palavras com o rato e depois carregue em “Ler o texto selecionado”. O DuoVox usa as vozes instaladas no Windows. O Windows não tem uma voz para todos os idiomas, e alguns PCs não conseguem adicionar mais; o DuoVox informa-o se faltar uma voz. Com um microfone, o DuoVox pode deixar de ouvir enquanto lê, por isso espere que a linha termine antes de falar.",
   "inperson.why.auto": "<strong>Não precisa de saber o idioma da outra pessoa.</strong> Escolha Auto para a outra pessoa, e o DuoVox deteta o idioma enquanto ela fala. Disponível com os planos Standard e Profissional e com horas Pay-As-You-Go.",
   "inperson.why.aloud": "<strong>A outra pessoa também o pode ouvir.</strong> O DuoVox pode ler cada tradução em voz alta. Para de ouvir enquanto fala, por isso espere que termine antes de continuar.",
   "learn.why.aloud": "<strong>Ouça como soa.</strong> Prima o botão do altifalante ao lado de uma linha e o DuoVox lê-a em voz alta, se o Windows tiver uma voz para esse idioma.",
@@ -1768,5 +1768,7 @@
   "terms.v39.s15.p2": "David Arthur Software Ltd, número de sociedade 14318326",
   "terms.v39.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Reino Unido",
   "terms.v39.s15.p4": "E-mail: info@duovox.net",
-  "terms.v39.s15.p5": "Para questões sobre uma encomenda ou um pagamento efetuado através da página de pagamento online, pode também contactar a Paddle em paddle.net."
+  "terms.v39.s15.p5": "Para questões sobre uma encomenda ou um pagamento efetuado através da página de pagamento online, pode também contactar a Paddle em paddle.net.",
+  "help.q.practise": "Posso praticar um idioma com o DuoVox?",
+  "help.a.practise": "Sim, em todos os planos. Abra o menu e escolha «Praticar». Escolha um idioma e um conjunto de palavras e frases úteis, prima «Ouvir» para ouvir e depois prima «Dizer» e repita a linha. O DuoVox mostra quais as palavras que não foram claras. A sua pronúncia é verificada no seu PC. A sua voz não é enviada para lado nenhum nem guardada, e «Praticar» não consome nenhuma das suas horas."
 }

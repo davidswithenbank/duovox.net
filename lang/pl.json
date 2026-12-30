@@ -1683,10 +1683,10 @@
   "home.feat.aloud.desc": "Włącz Czytanie na głos, a DuoVox będzie odczytywać każde tłumaczenie, gdy tylko się pojawi, używając głosów zainstalowanych w Windows. Dostępne w każdym planie.",
   "home.feat.auto.title": "Nie wiesz, który to język?",
   "home.feat.auto.desc": "Wybierz Auto, a DuoVox rozpozna język drugiej osoby, gdy zacznie mówić, a następnie rozpocznie tłumaczenie. Dostępne w planach Standardowy i Profesjonalny oraz w godzinach Pay-As-You-Go.",
-  "help.q.auto": "Nie wiem, jakim językiem mówi druga osoba",
-  "help.a.auto": "W planie Standardowy lub Profesjonalny albo w godzinach Pay-As-You-Go wybierz <strong>Auto (wykryj)</strong> u góry listy języków po stronie tej osoby. DuoVox wykryje język, gdy ta osoba zacznie mówić. Jeśli nie będzie w stanie, poprosi Cię o wybór. Auto nie jest dostępne przy opcji <strong>Mówiony jeden język</strong> ani wtedy, gdy <strong>System + mikrofon</strong> tworzy napisy osobno dla dźwięku z komputera i mikrofonu.",
+  "help.q.auto": "Co zrobić, jeśli nie wiem, jakim językiem mówi druga osoba?",
+  "help.a.auto": "W planie Standardowy lub Profesjonalny albo korzystając z godzin Pay-As-You-Go, wybierz „Auto (wykryj)” na górze dowolnej z dwóch list języków, po drugiej stronie ustaw język, który znasz, i naciśnij „Start”. DuoVox rozpoznaje język po kilku sekundach mowy i wyświetla jego nazwę. Jeśli nie może go rozpoznać, prosi o jego wybranie.",
   "help.q.aloud": "Czy DuoVox może odczytać tłumaczenie na głos?",
-  "help.a.aloud": "Tak, w każdym planie. Naciśnij przycisk głośnika u góry pola napisów i wybierz „Automatycznie, gdy pojawia się tekst” albo „Tylko gdy naciskam wiersz”. Aby usłyszeć tylko fragment wiersza, zaznacz słowa myszą, a potem naciśnij „Odczytaj zaznaczony tekst”. DuoVox używa głosów zainstalowanych w Windows. Windows nie ma głosu dla każdego języka, a na niektórych PC nie da się dodać kolejnych; DuoVox poinformuje Cię, jeśli głosu brakuje.",
+  "help.a.aloud": "Tak, w każdym planie. Naciśnij przycisk głośnika u góry pola napisów i wybierz „Automatycznie, gdy pojawia się tekst” albo „Tylko gdy naciskam wiersz”. Aby usłyszeć tylko fragment wiersza, zaznacz słowa myszą, a potem naciśnij „Odczytaj zaznaczony tekst”. DuoVox używa głosów zainstalowanych w Windows. Windows nie ma głosu dla każdego języka, a na niektórych PC nie da się dodać kolejnych; DuoVox poinformuje Cię, jeśli głosu brakuje. Przy użyciu mikrofonu DuoVox może przestać słuchać podczas czytania, więc poczekaj, aż skończy czytać wiersz, zanim zaczniesz mówić.",
   "inperson.why.auto": "<strong>Nie musisz znać jego języka.</strong> Wybierz Auto dla drugiej osoby, a DuoVox wykryje język, gdy zacznie mówić. Dostępne w planach Standardowy i Profesjonalny oraz w godzinach Pay-As-You-Go.",
   "inperson.why.aloud": "<strong>Ta osoba też może to usłyszeć.</strong> DuoVox może odczytywać każde tłumaczenie na głos. Przestaje nasłuchiwać, gdy mówi, więc poczekaj, aż skończy, zanim będziesz kontynuować.",
   "learn.why.aloud": "<strong>Usłysz, jak to brzmi.</strong> Naciśnij przycisk głośnika obok wiersza, a DuoVox odczyta go na głos, jeśli Windows ma głos dla tego języka.",
@@ -1768,5 +1768,7 @@
   "terms.v39.s15.p2": "David Arthur Software Ltd, numer spółki 14318326",
   "terms.v39.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Zjednoczone Królestwo",
   "terms.v39.s15.p4": "E-mail: info@duovox.net",
-  "terms.v39.s15.p5": "W sprawach dotyczących zamówienia lub płatności dokonanych na stronie płatności online możesz również skontaktować się z Paddle na stronie paddle.net."
+  "terms.v39.s15.p5": "W sprawach dotyczących zamówienia lub płatności dokonanych na stronie płatności online możesz również skontaktować się z Paddle na stronie paddle.net.",
+  "help.q.practise": "Czy mogę ćwiczyć język z DuoVox?",
+  "help.a.practise": "Tak, w każdym planie. Otwórz menu i wybierz „Ćwiczenia”. Wybierz język oraz zestaw przydatnych słów i zdań, naciśnij „Posłuchaj”, aby posłuchać, a następnie naciśnij „Powiedz” i powtórz wiersz. DuoVox pokazuje, które słowa nie były wyraźne. Twoja wymowa jest sprawdzana na Twoim komputerze. Twój głos nie jest nigdzie wysyłany ani zapisywany, a „Ćwiczenia” nie zużywają godzin z planu."
 }

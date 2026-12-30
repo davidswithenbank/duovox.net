@@ -1683,10 +1683,10 @@
   "home.feat.aloud.desc": "Sesli oku'yu açın; DuoVox, Windows'ta yüklü sesleri kullanarak her çeviriyi gelir gelmez sesli okur. Tüm planlarda kullanılabilir.",
   "home.feat.auto.title": "Hangi dil olduğunu bilmiyor musunuz?",
   "home.feat.auto.desc": "Otomatik'i seçin; DuoVox, karşı taraf konuşurken hangi dili konuştuğunu algılar ve ardından çevirmeye başlar. Standart ve Profesyonel planlarda ve Pay-As-You-Go saatleriyle kullanılabilir.",
-  "help.q.auto": "Karşı tarafın hangi dili konuştuğunu bilmiyorum",
-  "help.a.auto": "Standart veya Profesyonel planda ya da Pay-As-You-Go saatleriyle, dil listesinin en üstünden karşı taraf için <strong>Otomatik (algıla)</strong>'yı seçin. DuoVox, konuşurken dili algılar. Algılayamazsa sizden seçmenizi ister. <strong>Tek dil konuşuluyor</strong> ile veya <strong>Sistem + Mikrofon</strong> bilgisayarınızın sesini ve mikrofonunuzu ayrı ayrı altyazıladığında Otomatik sunulmaz.",
+  "help.q.auto": "Karşımdakinin hangi dili konuştuğunu bilmiyorsam ne yapmalıyım?",
+  "help.a.auto": "Standart, Profesyonel veya Pay-As-You-Go saatleriyle, iki dil listesinden birinin en üstündeki “Otomatik (algıla)” seçeneğini seçin, diğer tarafı bildiğiniz dile ayarlayın ve “Başlat” düğmesine basın. DuoVox birkaç saniyelik konuşmadan sonra dili belirler ve adını gösterir. Belirleyemezse sizden seçmenizi ister.",
   "help.q.aloud": "DuoVox çeviriyi sesli okuyabilir mi?",
-  "help.a.aloud": "Evet, tüm planlarda. Bir altyazı kutusunun üst kısmındaki hoparlör düğmesine basın ve “Metin geldikçe otomatik” veya “Yalnızca bir satıra bastığımda” seçeneğini seçin. Bir satırın yalnızca bir kısmını duymak için kelimeleri fareyle seçin, ardından “Seçili metni oku” düğmesine basın. DuoVox, Windows'ta yüklü olan sesleri kullanır. Windows'ta her dil için bir ses bulunmaz ve bazı bilgisayarlara daha fazlası eklenemez; bir ses eksikse DuoVox size bunu bildirir.",
+  "help.a.aloud": "Evet, tüm planlarda. Bir altyazı kutusunun üst kısmındaki hoparlör düğmesine basın ve “Metin geldikçe otomatik” veya “Yalnızca bir satıra bastığımda” seçeneğini seçin. Bir satırın yalnızca bir kısmını duymak için kelimeleri fareyle seçin, ardından “Seçili metni oku” düğmesine basın. DuoVox, Windows'ta yüklü olan sesleri kullanır. Windows'ta her dil için bir ses bulunmaz ve bazı bilgisayarlara daha fazlası eklenemez; bir ses eksikse DuoVox size bunu bildirir. Mikrofon kullanılırken DuoVox sesli okuma sırasında dinlemeyi durdurabilir; bu nedenle konuşmadan önce satırın okunmasını bekleyin.",
   "inperson.why.auto": "<strong>Dillerini bilmeniz gerekmez.</strong> Karşı taraf için Otomatik'i seçin; DuoVox, onlar konuşurken dili algılar. Standart ve Profesyonel planlarda ve Pay-As-You-Go saatleriyle kullanılabilir.",
   "inperson.why.aloud": "<strong>Onlar da duyabilir.</strong> DuoVox her çeviriyi sesli okuyabilir. Konuşurken dinlemeyi durdurur, bu yüzden devam etmeden önce bitirmesini bekleyin.",
   "learn.why.aloud": "<strong>Kulağa nasıl geldiğini duyun.</strong> Bir satırın yanındaki hoparlör düğmesine basın; Windows'ta o dil için bir ses varsa DuoVox onu sesli okur.",
@@ -1768,5 +1768,7 @@
   "terms.v39.s15.p2": "David Arthur Software Ltd, şirket numarası 14318326",
   "terms.v39.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Birleşik Krallık",
   "terms.v39.s15.p4": "E-posta: info@duovox.net",
-  "terms.v39.s15.p5": "Çevrimiçi ödeme sayfası üzerinden verilen bir sipariş veya yapılan bir ödeme hakkındaki sorularınız için Paddle ile paddle.net adresinden de iletişime geçebilirsiniz."
+  "terms.v39.s15.p5": "Çevrimiçi ödeme sayfası üzerinden verilen bir sipariş veya yapılan bir ödeme hakkındaki sorularınız için Paddle ile paddle.net adresinden de iletişime geçebilirsiniz.",
+  "help.q.practise": "DuoVox ile bir dilde pratik yapabilir miyim?",
+  "help.a.practise": "Evet, her planda. Menüyü açın ve “Pratik” seçeneğini seçin. Bir dil ve işe yarayan kelime ve cümlelerden oluşan bir paket seçin, dinlemek için “Dinle” düğmesine basın, sonra “Söyle” düğmesine basıp satırı tekrarlayın. DuoVox hangi kelimelerin net anlaşılmadığını gösterir. Telaffuzunuz bilgisayarınızda kontrol edilir. Sesiniz hiçbir yere gönderilmez veya kaydedilmez ve “Pratik” planınızdaki saatleri tüketmez."
 }

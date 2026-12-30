@@ -1683,10 +1683,10 @@
   "home.feat.aloud.desc": "Bật Read aloud và DuoVox sẽ đọc to từng bản dịch ngay khi bản dịch xuất hiện, bằng các giọng nói đã cài đặt trong Windows. Có trên mọi gói.",
   "home.feat.auto.title": "Không chắc đó là ngôn ngữ nào?",
   "home.feat.auto.desc": "Chọn Auto và DuoVox sẽ xác định ngôn ngữ của người kia khi họ nói, rồi bắt đầu dịch. Có với Standard, Professional và giờ Pay-As-You-Go.",
-  "help.q.auto": "Tôi không biết người kia nói ngôn ngữ nào",
-  "help.a.auto": "Với Standard, Professional hoặc giờ Pay-As-You-Go, hãy chọn <strong>Auto (detect)</strong> ở đầu danh sách ngôn ngữ cho phía của họ. DuoVox sẽ phát hiện ngôn ngữ khi họ nói. Nếu không thể, ứng dụng sẽ yêu cầu bạn chọn. Auto không có với <strong>One language spoken</strong>, hoặc khi <strong>System + Mic</strong> tạo phụ đề riêng cho âm thanh từ PC và micrô của bạn.",
+  "help.q.auto": "Nếu tôi không biết người kia nói ngôn ngữ nào thì sao?",
+  "help.a.auto": "Với gói Standard, Professional hoặc số giờ Pay-As-You-Go, hãy chọn “Auto (detect)” ở đầu một trong hai danh sách ngôn ngữ, đặt phía còn lại thành ngôn ngữ bạn biết, rồi nhấn “Start”. DuoVox nhận diện ngôn ngữ sau vài giây nghe tiếng nói và hiển thị tên ngôn ngữ đó. Nếu không nhận diện được, ứng dụng sẽ yêu cầu bạn chọn.",
   "help.q.aloud": "DuoVox có thể đọc to bản dịch không?",
-  "help.a.aloud": "Có, trên mọi gói. Nhấn nút loa ở đầu một ô phụ đề rồi chọn “Automatically, as text arrives” hoặc “Only when I press a line”. Để chỉ nghe một phần của dòng, hãy dùng chuột chọn các từ, rồi nhấn “Speak selected text”. DuoVox sử dụng các giọng nói được cài đặt trong Windows. Windows không có giọng nói cho mọi ngôn ngữ, và một số PC không thể thêm giọng nói; DuoVox sẽ cho bạn biết nếu thiếu giọng nói.",
+  "help.a.aloud": "Có, trên mọi gói. Nhấn nút loa ở đầu một ô phụ đề rồi chọn “Automatically, as text arrives” hoặc “Only when I press a line”. Để chỉ nghe một phần của dòng, hãy dùng chuột chọn các từ, rồi nhấn “Speak selected text”. DuoVox sử dụng các giọng nói được cài đặt trong Windows. Windows không có giọng nói cho mọi ngôn ngữ, và một số PC không thể thêm giọng nói; DuoVox sẽ cho bạn biết nếu thiếu giọng nói. Khi dùng micrô, DuoVox có thể ngừng nghe trong lúc đọc, vì vậy hãy đợi ứng dụng đọc xong dòng đó rồi mới nói.",
   "inperson.why.auto": "<strong>Bạn không cần biết ngôn ngữ của họ.</strong> Chọn Auto cho người kia, và DuoVox sẽ phát hiện ngôn ngữ khi họ nói. Có với Standard, Professional và giờ Pay-As-You-Go.",
   "inperson.why.aloud": "<strong>Họ cũng có thể nghe được.</strong> DuoVox có thể đọc to từng bản dịch. Ứng dụng sẽ ngừng nghe khi đang nói, vì vậy hãy đợi đọc xong rồi hãy tiếp tục.",
   "learn.why.aloud": "<strong>Nghe xem phát âm thế nào.</strong> Nhấn nút loa bên cạnh một dòng và DuoVox sẽ đọc to dòng đó, nếu Windows có giọng nói cho ngôn ngữ đó.",
@@ -1768,5 +1768,7 @@
   "terms.v39.s15.p2": "David Arthur Software Ltd, số đăng ký công ty 14318326",
   "terms.v39.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Vương quốc Anh",
   "terms.v39.s15.p4": "Email: info@duovox.net",
-  "terms.v39.s15.p5": "Nếu có câu hỏi về một đơn hàng hoặc khoản thanh toán qua trang thanh toán trực tuyến, bạn cũng có thể liên hệ với Paddle tại paddle.net."
+  "terms.v39.s15.p5": "Nếu có câu hỏi về một đơn hàng hoặc khoản thanh toán qua trang thanh toán trực tuyến, bạn cũng có thể liên hệ với Paddle tại paddle.net.",
+  "help.q.practise": "Tôi có thể luyện tập ngôn ngữ với DuoVox không?",
+  "help.a.practise": "Có, trên mọi gói. Mở menu và chọn “Practise”. Chọn một ngôn ngữ và một bộ luyện tập gồm các từ và câu hữu ích, nhấn “Hear it” để nghe, rồi nhấn “Say it” và đọc lại dòng đó. DuoVox cho biết những từ bạn nói chưa rõ. Giọng nói của bạn được kiểm tra trên PC, không được gửi đi đâu hay lưu lại, và “Practise” không dùng đến số giờ của bạn."
 }
