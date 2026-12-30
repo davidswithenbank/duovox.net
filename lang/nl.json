@@ -1688,7 +1688,7 @@
   "help.q.aloud": "Kan DuoVox de vertaling voorlezen?",
   "help.a.aloud": "Ja, bij elk pakket. Druk op de luidsprekerknop bovenaan een ondertitelvak en kies \"Automatisch, zodra er tekst binnenkomt\" of \"Alleen als ik op een regel druk\". Om slechts een deel van een regel te horen, selecteert u de woorden met de muis en drukt u daarna op \"Geselecteerde tekst voorlezen\". DuoVox gebruikt de stemmen die in Windows zijn geïnstalleerd. Windows heeft niet voor elke taal een stem, en op sommige pc's kunnen er geen extra stemmen worden toegevoegd; DuoVox laat u weten als er een stem ontbreekt. Met een microfoon kan DuoVox stoppen met luisteren tijdens het voorlezen. Wacht daarom tot de regel is voorgelezen voordat u spreekt.",
   "inperson.why.auto": "<strong>U hoeft hun taal niet te kennen.</strong> Kies Auto voor de andere persoon en DuoVox detecteert de taal terwijl die spreekt. Beschikbaar met Standard, Professional en Pay-As-You-Go-uren.",
-  "inperson.why.aloud": "<strong>Zij kunnen het ook horen.</strong> DuoVox kan elke vertaling voorlezen. Tijdens het spreken stopt het met luisteren, dus wacht tot het klaar is voordat u verdergaat.",
+  "inperson.why.aloud": "<strong>Zij kunnen het ook horen.</strong> DuoVox kan elke vertaling voorlezen. Met een microfoon kan DuoVox stoppen met luisteren tijdens het voorlezen. Wacht daarom tot de regel is voorgelezen voordat u spreekt.",
   "learn.why.aloud": "<strong>Hoor hoe het klinkt.</strong> Druk op de luidsprekerknop naast een regel en DuoVox leest die hardop voor, als Windows een stem voor die taal heeft.",
   "terms.v39.title": "DuoVox — Gebruiksvoorwaarden",
   "terms.v39.updated": "Version 3.9 — last updated 26 december 2026",

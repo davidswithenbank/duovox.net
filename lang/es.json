@@ -1688,7 +1688,7 @@
   "help.q.aloud": "¿Puede DuoVox leer la traducción en voz alta?",
   "help.a.aloud": "Sí, en todos los planes. Pulse el botón del altavoz en la parte superior de un cuadro de subtítulos y elija «Automáticamente, a medida que llega el texto» o «Solo cuando pulso una línea». Para escuchar solo una parte de una línea, seleccione las palabras con el ratón y luego pulse «Leer el texto seleccionado». DuoVox usa las voces instaladas en Windows. Windows no tiene una voz para todos los idiomas, y algunos PC no permiten añadir más; DuoVox le avisa si falta una voz. Con un micrófono, puede que DuoVox deje de escuchar mientras lee en voz alta, así que espere a que termine la línea antes de hablar.",
   "inperson.why.auto": "<strong>No necesitas saber su idioma.</strong> Elige Auto para la otra persona, y DuoVox detecta el idioma mientras habla. Disponible con los planes Estándar y Profesional y con horas Pay-As-You-Go.",
-  "inperson.why.aloud": "<strong>Ellos también pueden oírlo.</strong> DuoVox puede leer cada traducción en voz alta. Deja de escuchar mientras habla, así que espera a que termine antes de seguir.",
+  "inperson.why.aloud": "<strong>Ellos también pueden oírlo.</strong> DuoVox puede leer cada traducción en voz alta. Con un micrófono, puede que DuoVox deje de escuchar mientras lee en voz alta, así que espera a que termine la línea antes de hablar.",
   "learn.why.aloud": "<strong>Escucha cómo suena.</strong> Pulsa el botón del altavoz junto a una línea y DuoVox la leerá en voz alta, si Windows tiene una voz para ese idioma.",
   "terms.v39.title": "DuoVox — Condiciones de uso",
   "terms.v39.updated": "Version 3.9 — last updated 26 de diciembre de 2026",

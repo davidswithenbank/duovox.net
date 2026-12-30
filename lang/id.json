@@ -1688,7 +1688,7 @@
   "help.q.aloud": "Bisakah DuoVox membacakan terjemahannya?",
   "help.a.aloud": "Ya, di semua paket. Tekan tombol speaker di bagian atas kotak teks caption dan pilih \"Otomatis, saat teks tiba\" atau \"Hanya saat saya menekan baris\". Untuk mendengar hanya sebagian dari satu baris, pilih kata-katanya dengan mouse, lalu tekan \"Bacakan teks yang dipilih\". DuoVox menggunakan suara yang terpasang di Windows. Windows tidak memiliki suara untuk setiap bahasa, dan beberapa PC tidak dapat menambahkan lebih banyak; DuoVox memberi tahu Anda jika ada suara yang tidak tersedia. Jika menggunakan mikrofon, DuoVox mungkin berhenti mendengarkan saat membacakan teks, jadi tunggu sampai barisnya selesai dibacakan sebelum berbicara.",
   "inperson.why.auto": "<strong>Anda tidak perlu tahu bahasanya.</strong> Pilih Otomatis untuk lawan bicara, dan DuoVox mendeteksi bahasanya saat mereka berbicara. Tersedia dengan Standard, Professional, dan jam Pay-As-You-Go.",
-  "inperson.why.aloud": "<strong>Mereka juga bisa mendengarnya.</strong> DuoVox dapat membacakan setiap terjemahan. DuoVox berhenti mendengarkan saat berbicara, jadi tunggu sampai selesai sebelum Anda melanjutkan.",
+  "inperson.why.aloud": "<strong>Mereka juga bisa mendengarnya.</strong> DuoVox dapat membacakan setiap terjemahan. Jika menggunakan mikrofon, DuoVox mungkin berhenti mendengarkan saat membacakan teks, jadi tunggu sampai barisnya selesai dibacakan sebelum berbicara.",
   "learn.why.aloud": "<strong>Dengarkan bunyinya.</strong> Tekan tombol speaker di samping sebuah baris dan DuoVox akan membacakannya, jika Windows memiliki suara untuk bahasa tersebut.",
   "terms.v39.title": "DuoVox — Ketentuan Penggunaan",
   "terms.v39.updated": "Version 3.9 — last updated 26 Desember 2026",

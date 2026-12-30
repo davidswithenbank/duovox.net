@@ -1688,7 +1688,7 @@
   "help.q.aloud": "DuoVox çeviriyi sesli okuyabilir mi?",
   "help.a.aloud": "Evet, tüm planlarda. Bir altyazı kutusunun üst kısmındaki hoparlör düğmesine basın ve “Metin geldikçe otomatik” veya “Yalnızca bir satıra bastığımda” seçeneğini seçin. Bir satırın yalnızca bir kısmını duymak için kelimeleri fareyle seçin, ardından “Seçili metni oku” düğmesine basın. DuoVox, Windows'ta yüklü olan sesleri kullanır. Windows'ta her dil için bir ses bulunmaz ve bazı bilgisayarlara daha fazlası eklenemez; bir ses eksikse DuoVox size bunu bildirir. Mikrofon kullanılırken DuoVox sesli okuma sırasında dinlemeyi durdurabilir; bu nedenle konuşmadan önce satırın okunmasını bekleyin.",
   "inperson.why.auto": "<strong>Dillerini bilmeniz gerekmez.</strong> Karşı taraf için Otomatik'i seçin; DuoVox, onlar konuşurken dili algılar. Standart ve Profesyonel planlarda ve Pay-As-You-Go saatleriyle kullanılabilir.",
-  "inperson.why.aloud": "<strong>Onlar da duyabilir.</strong> DuoVox her çeviriyi sesli okuyabilir. Konuşurken dinlemeyi durdurur, bu yüzden devam etmeden önce bitirmesini bekleyin.",
+  "inperson.why.aloud": "<strong>Onlar da duyabilir.</strong> DuoVox her çeviriyi sesli okuyabilir. Mikrofon kullanılırken DuoVox sesli okuma sırasında dinlemeyi durdurabilir; bu nedenle konuşmadan önce satırın okunmasını bekleyin.",
   "learn.why.aloud": "<strong>Kulağa nasıl geldiğini duyun.</strong> Bir satırın yanındaki hoparlör düğmesine basın; Windows'ta o dil için bir ses varsa DuoVox onu sesli okur.",
   "terms.v39.title": "DuoVox — Kullanım Koşulları",
   "terms.v39.updated": "Version 3.9 — last updated 26 Aralık 2026",

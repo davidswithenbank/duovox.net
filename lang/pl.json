@@ -1688,7 +1688,7 @@
   "help.q.aloud": "Czy DuoVox może odczytać tłumaczenie na głos?",
   "help.a.aloud": "Tak, w każdym planie. Naciśnij przycisk głośnika u góry pola napisów i wybierz „Automatycznie, gdy pojawia się tekst” albo „Tylko gdy naciskam wiersz”. Aby usłyszeć tylko fragment wiersza, zaznacz słowa myszą, a potem naciśnij „Odczytaj zaznaczony tekst”. DuoVox używa głosów zainstalowanych w Windows. Windows nie ma głosu dla każdego języka, a na niektórych PC nie da się dodać kolejnych; DuoVox poinformuje Cię, jeśli głosu brakuje. Przy użyciu mikrofonu DuoVox może przestać słuchać podczas czytania, więc poczekaj, aż skończy czytać wiersz, zanim zaczniesz mówić.",
   "inperson.why.auto": "<strong>Nie musisz znać jego języka.</strong> Wybierz Auto dla drugiej osoby, a DuoVox wykryje język, gdy zacznie mówić. Dostępne w planach Standardowy i Profesjonalny oraz w godzinach Pay-As-You-Go.",
-  "inperson.why.aloud": "<strong>Ta osoba też może to usłyszeć.</strong> DuoVox może odczytywać każde tłumaczenie na głos. Przestaje nasłuchiwać, gdy mówi, więc poczekaj, aż skończy, zanim będziesz kontynuować.",
+  "inperson.why.aloud": "<strong>Ta osoba też może to usłyszeć.</strong> DuoVox może odczytywać każde tłumaczenie na głos. Przy użyciu mikrofonu DuoVox może przestać słuchać podczas czytania, więc poczekaj, aż skończy czytać wiersz, zanim zaczniesz mówić.",
   "learn.why.aloud": "<strong>Usłysz, jak to brzmi.</strong> Naciśnij przycisk głośnika obok wiersza, a DuoVox odczyta go na głos, jeśli Windows ma głos dla tego języka.",
   "terms.v39.title": "DuoVox — Warunki korzystania",
   "terms.v39.updated": "Version 3.9 — last updated 26 grudnia 2026 r.",

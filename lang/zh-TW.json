@@ -1688,7 +1688,7 @@
   "help.q.aloud": "DuoVox 可以把翻譯朗讀出來嗎？",
   "help.a.aloud": "可以，所有方案都支援。按一下字幕框頂端的喇叭按鈕，然後選擇「文字出現時自動朗讀」或「僅在我按下某行時」。若只想聽某一行中的一部分，請用滑鼠選取文字，然後按下「朗讀所選文字」。DuoVox 會使用 Windows 中已安裝的語音。Windows 並非每種語言都有語音，且有些 PC 無法再新增更多語音；若缺少語音，DuoVox 會提示您。使用麥克風時，DuoVox 可能會在朗讀期間停止聆聽，因此請等這段文字讀完後再說話。",
   "inperson.why.auto": "<strong>你不需要知道對方說什麼語言。</strong>為對方選擇自動，DuoVox 會在對方說話時偵測語言。適用於 Standard、Professional 和 Pay-As-You-Go 時數。",
-  "inperson.why.aloud": "<strong>對方也能聽見。</strong>DuoVox 可以把每則翻譯朗讀出來。它在朗讀時會停止聆聽，所以請等它說完再繼續。",
+  "inperson.why.aloud": "<strong>對方也能聽見。</strong>DuoVox 可以把每則翻譯朗讀出來。使用麥克風時，DuoVox 可能會在朗讀期間停止聆聽，因此請等這段文字讀完後再說話。",
   "learn.why.aloud": "<strong>聽聽實際聽起來如何。</strong>按一下某一行旁邊的喇叭按鈕，DuoVox 就會將其朗讀出來，前提是 Windows 有該語言的語音。",
   "terms.v39.title": "DuoVox — 使用條款",
   "terms.v39.updated": "Version 3.9 — last updated 2026年12月26日",

@@ -1688,7 +1688,7 @@
   "help.q.aloud": "DuoVox có thể đọc to bản dịch không?",
   "help.a.aloud": "Có, trên mọi gói. Nhấn nút loa ở đầu một ô phụ đề rồi chọn “Automatically, as text arrives” hoặc “Only when I press a line”. Để chỉ nghe một phần của dòng, hãy dùng chuột chọn các từ, rồi nhấn “Speak selected text”. DuoVox sử dụng các giọng nói được cài đặt trong Windows. Windows không có giọng nói cho mọi ngôn ngữ, và một số PC không thể thêm giọng nói; DuoVox sẽ cho bạn biết nếu thiếu giọng nói. Khi dùng micrô, DuoVox có thể ngừng nghe trong lúc đọc, vì vậy hãy đợi ứng dụng đọc xong dòng đó rồi mới nói.",
   "inperson.why.auto": "<strong>Bạn không cần biết ngôn ngữ của họ.</strong> Chọn Auto cho người kia, và DuoVox sẽ phát hiện ngôn ngữ khi họ nói. Có với Standard, Professional và giờ Pay-As-You-Go.",
-  "inperson.why.aloud": "<strong>Họ cũng có thể nghe được.</strong> DuoVox có thể đọc to từng bản dịch. Ứng dụng sẽ ngừng nghe khi đang nói, vì vậy hãy đợi đọc xong rồi hãy tiếp tục.",
+  "inperson.why.aloud": "<strong>Họ cũng có thể nghe được.</strong> DuoVox có thể đọc to từng bản dịch. Khi dùng micrô, DuoVox có thể ngừng nghe trong lúc đọc, vì vậy hãy đợi ứng dụng đọc xong dòng đó rồi mới nói.",
   "learn.why.aloud": "<strong>Nghe xem phát âm thế nào.</strong> Nhấn nút loa bên cạnh một dòng và DuoVox sẽ đọc to dòng đó, nếu Windows có giọng nói cho ngôn ngữ đó.",
   "terms.v39.title": "DuoVox — Điều khoản Sử dụng",
   "terms.v39.updated": "Version 3.9 — last updated ngày 26 tháng 12 năm 2026",
